@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WP Representa Apps</title>
+<meta name="description" content="A WP Representa Apps desenvolve e publica aplicativos para celular com foco em utilidade, simplicidade e privacidade.">
+<style>
+  :root{--bg:#f6f8fb;--ink:#14202e;--muted:#5b6b7c;--brand:#1f6feb;--brand-d:#154fb0;--card:#fff;--line:#e3e9f0}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+  header,section,footer{padding:0 20px}
+  .wrap{max-width:880px;margin:0 auto}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+  .logo{font-weight:800;font-size:1.15rem;letter-spacing:-.01em}
+  .logo span{color:var(--brand)}
+  nav a{color:var(--muted);text-decoration:none;margin-left:20px;font-size:.95rem}
+  nav a:hover{color:var(--brand)}
+  .hero{padding:56px 0 48px}
+  .hero h1{font-size:clamp(1.9rem,6vw,2.9rem);line-height:1.15;letter-spacing:-.02em;max-width:640px}
+  .hero p{color:var(--muted);font-size:1.1rem;max-width:560px;margin:18px 0 28px}
+  .btn{display:inline-block;background:var(--brand);color:#fff;padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:600}
+  .btn:hover{background:var(--brand-d)}
+  h2{font-size:1.4rem;margin-bottom:18px;letter-spacing:-.01em}
+  .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+  .card h3{font-size:1.05rem;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:.95rem}
+  .block{padding:40px 0}
+  .soon{background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:26px;color:var(--muted)}
+  footer{border-top:1px solid var(--line);margin-top:30px;padding-top:24px;padding-bottom:36px;color:var(--muted);font-size:.9rem}
+  footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <nav>
+    <div class="logo">WP <span>Representa Apps</span></div>
+    <div><a href="#sobre">Sobre</a><a href="#apps">Apps</a><a href="#contato">Contato</a></div>
+  </nav>
+  <div class="hero">
+    <h1>Aplicativos simples, úteis e que respeitam a sua privacidade.</h1>
+    <p>Desenvolvemos e publicamos apps para celular pensados para o dia a dia, com poucos anúncios e foco no que realmente importa.</p>
+    <a class="btn" href="#apps">Ver nossos apps</a>
+  </div>
+</div></header>
+
+<section id="sobre"><div class="wrap block">
+  <h2>Sobre a empresa</h2>
+  <div class="grid">
+    <div class="card"><h3>Simplicidade</h3><p>Interfaces limpas e rápidas, que funcionam bem em qualquer celular.</p></div>
+    <div class="card"><h3>Privacidade</h3><p>Coletamos só o necessário e explicamos tudo na nossa Política de Privacidade.</p></div>
+    <div class="card"><h3>Evolução constante</h3><p>Ouvimos os usuários e melhoramos cada app com atualizações frequentes.</p></div>
+  </div>
+</div></section>
+
+<section id="apps"><div class="wrap block">
+  <h2>Nossos apps</h2>
+  <div class="soon">Novos aplicativos estão sendo preparados para a Google Play. Em breve eles aparecerão aqui.</div>
+</div></section>
+
+<section id="contato"><div class="wrap block">
+  <h2>Contato</h2>
+  <div class="card">
+    <p>Dúvidas, suporte ou parcerias? Escreva para
+    <a href="mailto:SEU_EMAIL_AQUI">SEU_EMAIL_AQUI</a>.</p>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <p><strong>WP Representa Apps</strong> · CNPJ 55.388.395/0001-33</p>
+  <p style="margin-top:6px"><a href="privacidade.html">Política de Privacidade</a></p>
+  <p style="margin-top:6px">© 2026 WP Representa Apps. Todos os direitos reservados.</p>
+</div></footer>
+
+</body>
+</html>
