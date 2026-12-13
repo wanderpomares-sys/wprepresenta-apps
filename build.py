@@ -32,6 +32,7 @@ def head(title, desc, path, image, image_alt, extra="", noindex=False, img_w=120
 {robots}
 <link rel="canonical" href="{U}{path}">
 <meta name="theme-color" content="#F3F5F9">
+<meta name="google-site-verification" content="3QZAj3a8KIga-3xISkt9A2uTwnG4x-6yoonYllILxy0">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/bricolage.woff" as="font" type="font/woff" crossorigin>
