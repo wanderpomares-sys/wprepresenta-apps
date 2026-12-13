@@ -1,76 +1,218 @@
+"""Gera o site da WP Representa Apps a partir do apps.json.
+
+Uso: python3 build.py   (escreve index.html, apps/<app>/index.html, sitemap.xml, robots.txt e 404.html na raiz)
+"""
 import json, os, shutil, html
 from datetime import date
-D = json.load(open("apps.json", encoding="utf-8")); S = D["site"]; A = D["apps"]
-OUT = "out"; U = S["url"]; E = html.escape
-shutil.rmtree(OUT, ignore_errors=True); os.makedirs(OUT)
-shutil.copy("style.css", f"{OUT}/style.css")
-open(f"{OUT}/.nojekyll", "w").write("")
 
-def head(title, desc, path, extra="", noindex=False):
-    robots = '<meta name="robots" content="noindex">' if noindex else ""
-    return f'''<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{E(title)}</title><meta name="description" content="{E(desc)}">{robots}
-<link rel="canonical" href="{U}{path}"><link rel="stylesheet" href="/style.css">
-<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR">
-<meta property="og:site_name" content="{S['name']}"><meta property="og:title" content="{E(title)}">
-<meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{U}{path}">
-<meta name="twitter:card" content="summary">{extra}</head><body>
-<header class="top"><div class="wrap"><a class="brand" href="/">{S['name']}</a><nav><a href="/#apps">Apps</a><a href="/#sobre">Sobre</a><a href="/#contato">Contato</a><a href="/privacidade.html">Privacidade</a></nav></div></header>'''
+D = json.load(open("apps.json", encoding="utf-8"))
+S, A, G = D["site"], D["apps"], {g["id"]: g for g in D["groups"]}
+U = S["url"]
+E = html.escape
+HOJE = date.today().isoformat()
+POR_SLUG = {a["slug"]: a for a in A}
+VERSAO = HOJE.replace("-", "")
 
-FOOT = f'''<footer><div class="wrap"><p><strong>{S['name']}</strong> · {S['company']}</p><p>CNPJ {S['cnpj']}</p><p>{S['address']}</p><p><a href="mailto:{S['email']}">{S['email']}</a> · <a href="/privacidade.html">Política de Privacidade</a></p><p>© {date.today().year} {S['name']}. Todos os direitos reservados.</p></div></footer></body></html>'''
+SHARE_DESC = "Apps e jogos para o celular: pelada, vôlei, pets, finanças da família, condomínio e jogos. Abra e escolha o seu."
 
-def ico(a): return f'<div class="ico" style="background:{a["color"]}" aria-hidden="true">{E(a["name"][0])}</div>'
 
-def buttons(a):
-    b = []
+def ld(obj):
+    return f'<script type="application/ld+json">{json.dumps(obj, ensure_ascii=False)}</script>'
+
+
+def head(title, desc, path, image, image_alt, extra="", noindex=False, img_w=1200, img_h=630):
+    robots = '<meta name="robots" content="noindex">' if noindex else '<meta name="robots" content="index,follow,max-image-preview:large">'
+    return f'''<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{E(title)}</title>
+<meta name="description" content="{E(desc)}">
+{robots}
+<link rel="canonical" href="{U}{path}">
+<meta name="theme-color" content="#F3F5F9">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/bricolage.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/style.css?v={VERSAO}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="{E(S['name'])}">
+<meta property="og:title" content="{E(title)}">
+<meta property="og:description" content="{E(desc)}">
+<meta property="og:url" content="{U}{path}">
+<meta property="og:image" content="{U}{image}">
+<meta property="og:image:secure_url" content="{U}{image}">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="{img_w}">
+<meta property="og:image:height" content="{img_h}">
+<meta property="og:image:alt" content="{E(image_alt)}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{E(title)}">
+<meta name="twitter:description" content="{E(desc)}">
+<meta name="twitter:image" content="{U}{image}">
+{extra}
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo"><div class="miolo">
+<a class="marca" href="/"><img src="/assets/favicon.svg" alt="" width="32" height="32">{E(S['name'])}</a>
+<nav class="menu" aria-label="Principal"><a href="/#apps">Apps</a><a href="/#empresa">Empresa</a><a href="/#contato">Contato</a></nav>
+</div></header>
+<main id="conteudo">
+'''
+
+
+def foot():
+    return f'''</main>
+<footer class="base"><div class="miolo">
+<div><strong>{E(S['name'])}</strong><p>{E(S['company'])}</p><p>CNPJ {E(S['cnpj'])}</p></div>
+<div><p>{E(S['address'])}</p><p><a href="mailto:{S['email']}">{S['email']}</a></p><p><a href="/privacidade.html">Política de Privacidade</a></p><p>© {date.today().year} {E(S['name'])}. Todos os direitos reservados.</p></div>
+</div></footer>
+</body>
+</html>
+'''
+
+
+def destino(a):
+    """Para onde o botão leva: Play Store, endereço do app ou versão de teste."""
+    return a.get("play") or a.get("url") or a.get("testUrl")
+
+
+def botao(a):
+    return f'<a class="botao" href="{E(destino(a))}" rel="noopener"><img src="{a["icon"]}" alt="" width="24" height="24">{E(a["name"])}</a>'
+
+
+def selos(a):
+    s = []
+    if a.get("play"):
+        s.append('<span class="selo">Na Google Play</span>')
     if a["status"] == "soon":
-        if a.get("testUrl"): return f'<a class="btn" href="{E(a["testUrl"])}" rel="noopener">{E(a["name"])}</a>'
-        return '<span class="btn off">Em breve</span>'
-    href = a.get("play") or a.get("url")
-    return f'<a class="btn" href="{E(href)}" rel="noopener">{E(a["name"])}</a>'
+        s.append('<span class="selo">Versão de teste</span>')
+    return "".join(s)
 
-def card(a):
-    live = a["status"] != "soon"
-    t = f'<a href="/apps/{a["slug"]}/">{E(a["name"])}</a>' if live else E(a["name"])
-    badge = '' if live else '<span class="badge">Em breve</span>'
-    return f'<article class="card">{ico(a)}<span class="tag">{E(a["category"])}</span><h2>{t}</h2>{badge}<p>{E(a["tagline"])}</p><div class="row" style="margin:0">{buttons(a)}</div></article>'
 
-# home
-ld = {"@context":"https://schema.org","@graph":[
- {"@type":"Organization","name":S["name"],"url":U,"email":S["email"]},
- {"@type":"WebSite","name":S["name"],"url":U,"inLanguage":"pt-BR"},
- {"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i+1,"url":f"{U}/apps/{a['slug']}/","name":a["name"]} for i,a in enumerate([x for x in A if x["status"]!="soon"])]}]}
-live = [a for a in A if a["status"] != "soon"]; soon = [a for a in A if a["status"] == "soon"]
-body = f'''<main><section class="hero"><div class="wrap"><h1>{E(S["tagline"])}</h1><p>{E(S["description"])}</p></div></section>
-<section class="wrap" id="apps"><div class="grid">{"".join(card(a) for a in live+soon)}</div></section>
-<section class="wrap" id="sobre"><h2>Sobre a empresa</h2><div class="grid" style="padding-top:0"><div class="card"><h3 style="margin:0">Simplicidade</h3><p>Interfaces limpas e rápidas, que funcionam bem em qualquer celular.</p></div><div class="card"><h3 style="margin:0">Privacidade</h3><p>Coletamos só o necessário e explicamos tudo na nossa <a href="/privacidade.html">Política de Privacidade</a>.</p></div><div class="card"><h3 style="margin:0">Evolução constante</h3><p>Ouvimos os usuários e melhoramos cada app com atualizações frequentes.</p></div></div></section>
-<section class="wrap" id="contato" style="padding-bottom:56px"><h2>Contato</h2><div class="card"><p>Dúvidas, suporte ou parcerias? Escreva para <a href="mailto:{S['email']}">{S['email']}</a>.</p></div></section></main>'''
-open(f"{OUT}/index.html","w",encoding="utf-8").write(
-  head(f'{S["name"]} – Aplicativos e jogos para celular', S["description"], "/", f'<script type="application/ld+json">{json.dumps(ld,ensure_ascii=False)}</script>') + body + FOOT)
+def pagina_app(a):
+    return a["status"] != "soon"
 
-# app pages
-urls = [("/",1.0)]
-for a in live:
-    p = f'/apps/{a["slug"]}/'; urls.append((p,0.8))
-    others = [x for x in live if x is not a][:3]
-    kw = ", ".join(a["keywords"])
-    sa = {"@context":"https://schema.org","@type":"SoftwareApplication" if a["category"]!="Jogos" else "VideoGame","name":a["name"],"description":a["description"],
-          "applicationCategory":"GameApplication" if a["category"]=="Jogos" else "LifestyleApplication","operatingSystem":"Android, Web",
-          "url":f"{U}{p}","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"publisher":{"@type":"Organization","name":S["name"],"url":U}}
-    if a.get("play"): sa["installUrl"]=a["play"]
-    more = "".join(f'<li><a href="/apps/{o["slug"]}/">{E(o["name"])}</a> – {E(o["tagline"])}</li>' for o in others)
-    page = f'''<main class="page"><div class="wrap"><div class="crumb"><a href="/">Início</a> › {E(a["name"])}</div>
-{ico(a)}<h1>{E(a["name"])}: {E(a["tagline"].rstrip("."))}</h1><p class="lead">{E(a["description"])}</p>
-<div class="row">{buttons(a)}</div>
-<h3>Sobre o {E(a["name"])}</h3><p>{E(a["description"])} Disponível para celular e também no navegador, sem complicação.</p>
 
-<h3>Veja também</h3><ul>{more}</ul></div></main>'''
-    os.makedirs(f"{OUT}/apps/{a['slug']}")
-    open(f"{OUT}/apps/{a['slug']}/index.html","w",encoding="utf-8").write(
-      head(f'{a["name"]} – {a["tagline"]} | {S["name"]}', a["description"][:158], p, f'<script type="application/ld+json">{json.dumps(sa,ensure_ascii=False)}</script>') + page + FOOT)
+def link_app(a):
+    return f'/apps/{a["slug"]}/' if pagina_app(a) else f'/#{a["slug"]}'
 
-open(f"{OUT}/404.html","w",encoding="utf-8").write(head("Página não encontrada | "+S["name"],"Página não encontrada.","/404.html",noindex=True)+'<main class="page"><div class="wrap"><h1>Página não encontrada</h1><p><a href="/">Voltar ao início</a></p></div></main>'+FOOT)
-open(f"{OUT}/sitemap.xml","w").write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+"".join(f"<url><loc>{U}{p}</loc><lastmod>{date.today()}</lastmod><priority>{w}</priority></url>" for p,w in urls)+"</urlset>")
-open(f"{OUT}/robots.txt","w").write(f"User-agent: *\nAllow: /\nSitemap: {U}/sitemap.xml\n")
-print("ok", len(urls), "paginas")
+
+def grade(apps, eager=True):
+    itens = []
+    for i, a in enumerate(apps):
+        load = "" if eager else ' loading="lazy"'
+        itens.append(f'<li style="--i:{i}"><a href="{link_app(a)}"><img src="{a["icon"]}" alt="" width="64" height="64"{load}><span>{E(a["name"])}</span></a></li>')
+    return f'<ul class="grade">{"".join(itens)}</ul>'
+
+
+# ---------- página inicial ----------
+ordem = [POR_SLUG[s] for s in D["home_order"]]
+
+fichas_html = []
+for gid, g in G.items():
+    apps = [a for a in ordem if a["group"] == gid]
+    if not apps:
+        continue
+    fs = []
+    for a in apps:
+        titulo = f'<a href="{link_app(a)}">{E(a["name"])}</a>' if pagina_app(a) else E(a["name"])
+        capa = (f'<div class="capa"><img src="{a["capa"]}" alt="{E(a["name"])}: {E(a["tagline"])}" width="1200" height="630" loading="lazy"></div>'
+                if a.get("capa") else f'<div class="capa capa-vazia"><img src="{a["icon"]}" alt="" width="120" height="120" loading="lazy"></div>')
+        fs.append(f'''<article class="ficha" id="{a["slug"]}" style="--tint:{g["tint"]}">
+<div class="info"><img class="icone" src="{a["icon"]}" alt="Ícone do {E(a["name"])}" width="72" height="72" loading="lazy">
+<h3>{titulo}</h3><p class="frase">{E(a["tagline"])}</p><p class="desc">{E(a["description"])}</p>
+<div class="rodape">{botao(a)}{selos(a)}</div></div>{capa}</article>''')
+    fichas_html.append(f'''<section class="grupo" aria-labelledby="g-{gid}"><div class="miolo">
+<div class="cabeca"><h2 id="g-{gid}">{E(g["name"])}</h2><p>{E(g["intro"])}</p></div>
+<div class="fichas">{"".join(fs)}</div></div></section>''')
+
+lista = [a for a in ordem if pagina_app(a)]
+home_ld = ld({"@context": "https://schema.org", "@graph": [
+    {"@type": "Organization", "@id": f"{U}/#empresa", "name": S["name"], "legalName": S["company"], "url": U + "/",
+     "logo": f"{U}/assets/apple-touch-icon.png", "email": S["email"], "taxID": S["cnpj"],
+     "address": {"@type": "PostalAddress", "streetAddress": "Av. Itapeva, 636, sala 01, 16º andar", "addressLocality": "São Paulo",
+                 "addressRegion": "SP", "postalCode": "01332-000", "addressCountry": "BR"}},
+    {"@type": "WebSite", "@id": f"{U}/#site", "name": S["name"], "url": U + "/", "inLanguage": "pt-BR", "publisher": {"@id": f"{U}/#empresa"}},
+    {"@type": "ItemList", "name": "Apps da WP Representa Apps",
+     "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{U}/apps/{a['slug']}/", "name": a["name"]} for i, a in enumerate(lista)]},
+]})
+
+home = head(f'{S["name"]}: aplicativos e jogos para celular', SHARE_DESC, "/", "/assets/compartilhar.jpg",
+            "Ícones dos apps da WP Representa Apps", home_ld) + f'''
+<section class="abertura"><div class="miolo">
+<div>
+<h1>{E(S["tagline"])}</h1>
+<p class="sub">{E(S["description"])}</p>
+<div class="acoes"><a class="botao" href="#apps">Ver os apps</a><span class="nota">{len(A)} apps, de pelada a finanças</span></div>
+</div>
+<div class="celular" aria-label="Todos os apps"><div class="tela"><span class="hora" aria-hidden="true">9:41</span>{grade(ordem[4:])}<div class="doca">{grade(ordem[:4])}</div></div></div>
+</div></section>
+<div id="apps">{"".join(fichas_html)}</div>
+<section class="empresa" id="empresa"><div class="miolo">
+<h2>Sobre a empresa</h2>
+<ul class="principios">
+<li><h3>Simplicidade</h3><p>Interfaces limpas e rápidas, que funcionam bem em qualquer celular.</p></li>
+<li><h3>Privacidade</h3><p>Coletamos só o necessário e explicamos tudo na nossa <a href="/privacidade.html">Política de Privacidade</a>.</p></li>
+<li><h3>Evolução constante</h3><p>Ouvimos os usuários e melhoramos cada app com atualizações frequentes.</p></li>
+</ul></div></section>
+<section class="contato" id="contato"><div class="miolo">
+<h2>Contato</h2><p>Dúvidas, suporte ou parcerias? Escreva para</p>
+<a class="email" href="mailto:{S["email"]}">{S["email"]}</a>
+</div></section>
+''' + foot()
+open("index.html", "w", encoding="utf-8").write(home)
+
+# ---------- páginas dos apps ----------
+shutil.rmtree("apps", ignore_errors=True)
+urls = [("/", "1.0")]
+for a in lista:
+    p = f'/apps/{a["slug"]}/'
+    urls.append((p, "0.8"))
+    g = G[a["group"]]
+    jogo = a["group"] == "jogos"
+    app_ld = {"@context": "https://schema.org", "@type": "VideoGame" if jogo else "SoftwareApplication",
+              "name": a["name"], "description": f'{a["tagline"]} {a["description"]}', "url": f"{U}{p}",
+              "image": f'{U}{a["capa"]}', "applicationCategory": "GameApplication" if jogo else "LifestyleApplication",
+              "operatingSystem": "Android, navegador", "inLanguage": "pt-BR", "publisher": {"@type": "Organization", "name": S["name"], "url": U + "/"}}
+    if jogo:
+        app_ld["gamePlatform"] = ["Celular", "Navegador"]
+    if a.get("play"):
+        app_ld["installUrl"] = a["play"]
+    if a.get("gratis"):
+        app_ld["offers"] = {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}
+    trilha = ld({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Início", "item": U + "/"},
+        {"@type": "ListItem", "position": 2, "name": a["name"], "item": f"{U}{p}"}]})
+    outros = [o for o in ordem if o is not a]
+    titulo = f'{a["name"]}: {a["tagline"].rstrip(".")} | {S["name"]}'
+    desc = f'{a["tagline"]} {a["description"]}'
+    pg = head(titulo, desc, p, a["capa"], f'{a["name"]}: {a["tagline"]}', ld(app_ld) + "\n" + trilha) + f'''
+<section class="app-topo" style="background:linear-gradient(180deg,{g["tint"]} 0,{g["tint"]} 62%,var(--nevoa) 100%)"><div class="miolo">
+<p class="trilha"><a href="/">Início</a> / <a href="/#g-{a["group"]}">{E(g["name"])}</a> / {E(a["name"])}</p>
+<div class="app-cab"><div>
+<img class="icone" src="{a["icon"]}" alt="Ícone do {E(a["name"])}" width="104" height="104">
+<h1>{E(a["name"])}</h1>
+<p class="frase">{E(a["tagline"])}</p>
+<p class="desc">{E(a["description"])}</p>
+<div class="acoes">{botao(a)}{selos(a)}</div>
+</div>
+<div class="app-capa"><img src="{a["capa"]}" alt="{E(a["name"])}: {E(a["tagline"])}" width="1200" height="630"></div>
+</div></div></section>
+<section class="outros"><div class="miolo"><h2>Outros apps</h2>{grade(outros, eager=False)}</div></section>
+''' + foot()
+    os.makedirs(f'apps/{a["slug"]}')
+    open(f'apps/{a["slug"]}/index.html', "w", encoding="utf-8").write(pg)
+
+open("404.html", "w", encoding="utf-8").write(
+    head(f'Página não encontrada | {S["name"]}', "Página não encontrada.", "/404.html", "/assets/compartilhar.jpg", S["name"], noindex=True)
+    + '<section class="texto-legal miolo"><h1>Página não encontrada</h1><p>O endereço pode ter mudado. <a href="/">Veja todos os apps</a>.</p></section>' + foot())
+
+sm = "".join(f"<url><loc>{U}{p}</loc><lastmod>{HOJE}</lastmod><priority>{w}</priority></url>" for p, w in urls)
+sm += f"<url><loc>{U}/privacidade.html</loc><priority>0.3</priority></url>"
+open("sitemap.xml", "w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>\n')
+open("robots.txt", "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {U}/sitemap.xml\n")
+print("ok:", len(urls), "páginas no sitemap")

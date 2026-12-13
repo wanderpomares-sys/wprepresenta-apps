@@ -1,3 +1,7 @@
-Como atualizar o site
-1. Edite apps.json (um bloco por app). Para app na Play Store, preencha "play". Para sair do "Em breve", troque "status" para "live" e preencha "url".
-2. Rode: python3 build.py   (gera a pasta out; copie o conteudo dela para a raiz do repositorio)
+Site da WP Representa Apps
+
+Para mudar um app: edite apps.json (nome, frase, descrição, endereço, link da Play Store).
+Para gerar o site: python3 build.py
+Imagens: assets/icons (ícone de cada app), assets/capas (capa de cada app, também usada na prévia do WhatsApp/Facebook),
+assets/compartilhar.jpg (prévia da página inicial).
+Fontes: Bricolage Grotesque e Figtree (licença OFL, em assets/fonts).

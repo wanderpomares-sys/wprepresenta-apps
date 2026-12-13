@@ -13,8 +13,6 @@
   {
    "slug": "baba-do-pet",
    "name": "Babá do Pet",
-   "category": "Pets",
-   "color": "#cfe8d5",
    "tagline": "Vacinas, ração, peso e gastos do seu pet. Tudo num lugar só.",
    "description": "Já parou para pensar em quanto você gasta com o seu pet? Abra e veja.",
    "url": "https://babadopet.com.br",
@@ -24,13 +22,15 @@
     "app para pets",
     "vacinas do pet",
     "controle de gastos com pet"
-   ]
+   ],
+   "group": "pets",
+   "gratis": false,
+   "icon": "/assets/icons/baba-do-pet.png",
+   "capa": "/assets/capas/baba-do-pet.jpg"
   },
   {
    "slug": "quadrafc",
    "name": "QuadraFC",
-   "category": "Esportes",
-   "color": "#d6e6f7",
    "tagline": "Sua pelada no telão.",
    "description": "Sorteio de times, placar ao vivo na TV, quem ganha fica, rateio da quadra e do churrasco. Entre na quadra e descubra o resto. Grátis.",
    "url": "https://quadrafc.com.br",
@@ -41,13 +41,15 @@
     "sorteio de times",
     "rateio da quadra",
     "futebol de quadra"
-   ]
+   ],
+   "group": "esporte",
+   "gratis": true,
+   "icon": "/assets/icons/quadrafc.png",
+   "capa": "/assets/capas/quadrafc.jpg"
   },
   {
    "slug": "areia-scout",
    "name": "Areia Scout",
-   "category": "Esportes",
-   "color": "#f7e6c4",
    "tagline": "Estatísticas de jogo e treino para a sua dupla de vôlei de areia.",
    "description": "Placar na TV, torneios, eventos e caixa. Veja o que o seu jogo mostra quando alguém conta os pontos. Grátis.",
    "url": "https://areiascout.com.br",
@@ -57,13 +59,15 @@
     "scout vôlei de areia",
     "estatísticas vôlei de praia",
     "torneio de duplas"
-   ]
+   ],
+   "group": "esporte",
+   "gratis": true,
+   "icon": "/assets/icons/areia-scout.png",
+   "capa": "/assets/capas/areia-scout.jpg"
   },
   {
    "slug": "volei-6",
    "name": "Vôlei 6",
-   "category": "Esportes",
-   "color": "#e6dcf5",
    "tagline": "Scout de vôlei de quadra na palma da mão.",
    "description": "Jogo ao vivo, estatísticas, agendas e comissão técnica. Abra e veja o que o seu time ainda não está enxergando.",
    "url": "https://www.volei6.com.br",
@@ -73,13 +77,15 @@
     "scout vôlei de quadra",
     "estatísticas de vôlei",
     "vôlei 6x6"
-   ]
+   ],
+   "group": "esporte",
+   "gratis": false,
+   "icon": "/assets/icons/volei-6.png",
+   "capa": "/assets/capas/volei-6.jpg"
   },
   {
    "slug": "achados-de-condominios",
    "name": "Achados de Condomínios",
-   "category": "Comunidade",
-   "color": "#f7d9d9",
    "tagline": "Compre, venda, doe e encontre no seu condomínio.",
    "description": "Tem coisa boa esperando nos vizinhos. Abra e descubra o que está à venda perto de você. Grátis.",
    "url": "https://achadosdecondominios.com.br",
@@ -89,13 +95,15 @@
     "classificados de condomínio",
     "vender para vizinhos",
     "doar no condomínio"
-   ]
+   ],
+   "group": "condominio",
+   "gratis": true,
+   "icon": "/assets/icons/achados-de-condominios.png",
+   "capa": "/assets/capas/achados-de-condominios.jpg"
   },
   {
    "slug": "smart-finance-family",
    "name": "Smart Finance Family",
-   "category": "Finanças",
-   "color": "#d5ecec",
    "tagline": "Gestão financeira da família, do extrato à análise.",
    "description": "Importe seus extratos e deixe a análise inteligente mostrar para onde o dinheiro vai. Com backup criptografado.",
    "url": "https://smartfinancefamily.com.br",
@@ -105,13 +113,15 @@
     "finanças da família",
     "importar extrato",
     "controle financeiro familiar"
-   ]
+   ],
+   "group": "financas",
+   "gratis": false,
+   "icon": "/assets/icons/smart-finance-family.png",
+   "capa": "/assets/capas/smart-finance-family.jpg"
   },
   {
    "slug": "imperio-das-maquinas",
    "name": "Império das Máquinas",
-   "category": "Jogos",
-   "color": "#f2e3cf",
    "tagline": "Risco não é sorte, é gestão.",
    "description": "Pegue contratos, controle o risco e construa seu império de máquinas pesadas. Até onde você chega? Grátis.",
    "url": "https://imperiodasmaquinaspesadas.com.br",
@@ -121,13 +131,15 @@
     "simulador de máquinas pesadas",
     "jogo de gestão",
     "jogo de contratos"
-   ]
+   ],
+   "group": "jogos",
+   "gratis": true,
+   "icon": "/assets/icons/imperio-das-maquinas.png",
+   "capa": "/assets/capas/imperio-das-maquinas.jpg"
   },
   {
    "slug": "gemmo",
    "name": "Gemmo",
-   "category": "Jogos",
-   "color": "#e9d9f3",
    "tagline": "Combine gemas e restaure o Palácio de Cristal.",
    "description": "Mais de 300 fases esperando por você. Grátis, direto no celular.",
    "url": "https://gemmo.com.br",
@@ -137,26 +149,30 @@
     "jogo de combinar gemas",
     "jogo match 3",
     "jogo de fases"
-   ]
+   ],
+   "group": "jogos",
+   "gratis": true,
+   "icon": "/assets/icons/gemmo.png",
+   "capa": "/assets/capas/gemmo.jpg"
   },
   {
    "slug": "rio-em-chamas-3d",
    "name": "Rio em Chamas 3D",
-   "category": "Jogos",
-   "color": "#f7ddcf",
    "tagline": "Pilote um caça sobre o rio e derrube as pontes.",
    "description": "Em 3D, com visão de cabine e 10 fases.",
    "url": "",
    "play": "",
    "testUrl": "https://wanderpomares-sys.github.io/Rio-De-Fogo-Game/",
    "status": "soon",
-   "keywords": []
+   "keywords": [],
+   "group": "jogos",
+   "gratis": false,
+   "icon": "/assets/icons/rio-em-chamas-3d.svg",
+   "capa": ""
   },
   {
    "slug": "telegame-77",
    "name": "Telegame 77",
-   "category": "Jogos",
-   "color": "#e3e3d3",
    "tagline": "A disputa que começou em 1977, agora em 3D.",
    "description": "Paredão, Tênis, Futebol e Barreira. Qual deles vai te prender? Grátis e funciona sem internet.",
    "url": "https://telegame77.com.br",
@@ -166,13 +182,15 @@
     "jogo de raquete e bola",
     "jogo retrô",
     "jogo estilo pong"
-   ]
+   ],
+   "group": "jogos",
+   "gratis": true,
+   "icon": "/assets/icons/telegame-77.png",
+   "capa": "/assets/capas/telegame-77.jpg"
   },
   {
    "slug": "hoopix",
    "name": "Hoopix",
-   "category": "Jogos",
-   "color": "#d9e6d3",
    "tagline": "Do bairro à LMB.",
    "description": "Monte seu time de basquete e vire campeão mundial. Dá para chegar lá?",
    "url": "https://hoopix.com.br",
@@ -182,7 +200,56 @@
     "jogo de basquete",
     "montar time de basquete",
     "jogo de gestão de basquete"
-   ]
+   ],
+   "group": "jogos",
+   "gratis": false,
+   "icon": "/assets/icons/hoopix.png",
+   "capa": "/assets/capas/hoopix.jpg"
   }
+ ],
+ "groups": [
+  {
+   "id": "esporte",
+   "name": "Esporte",
+   "intro": "Pelada, vôlei de areia e vôlei de quadra, com placar e estatística.",
+   "tint": "#DCE7FA"
+  },
+  {
+   "id": "jogos",
+   "name": "Jogos",
+   "intro": "Estratégia, gemas, raquete e bola, basquete e avião.",
+   "tint": "#FBE4D5"
+  },
+  {
+   "id": "pets",
+   "name": "Pets",
+   "intro": "Os cuidados com o seu pet, num lugar só.",
+   "tint": "#DDEFE2"
+  },
+  {
+   "id": "financas",
+   "name": "Finanças",
+   "intro": "O dinheiro da família, organizado.",
+   "tint": "#D6EEEA"
+  },
+  {
+   "id": "condominio",
+   "name": "Condomínio",
+   "intro": "Compra, venda e doação entre vizinhos.",
+   "tint": "#F6EAC6"
+  }
+ ],
+ "home_order": [
+  "baba-do-pet",
+  "quadrafc",
+  "areia-scout",
+  "volei-6",
+  "gemmo",
+  "imperio-das-maquinas",
+  "telegame-77",
+  "hoopix",
+  "smart-finance-family",
+  "achados-de-condominios",
+  "rio-em-chamas-3d"
  ]
 }
