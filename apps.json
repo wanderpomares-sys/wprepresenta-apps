@@ -26,7 +26,9 @@
    "group": "pets",
    "gratis": false,
    "icon": "/assets/icons/baba-do-pet.png",
-   "capa": "/assets/capas/baba-do-pet.jpg"
+   "capa": "/assets/capas/baba-do-pet.jpg",
+   "seo_title": "Babá do Pet: vacinas, ração, peso e gastos do pet",
+   "seo_desc": "Vacinas, ração, peso e gastos do seu pet num só lugar. Já parou para pensar em quanto você gasta com o seu pet? Abra o Babá do Pet e veja."
   },
   {
    "slug": "quadrafc",
@@ -45,7 +47,9 @@
    "group": "esporte",
    "gratis": true,
    "icon": "/assets/icons/quadrafc.png",
-   "capa": "/assets/capas/quadrafc.jpg"
+   "capa": "/assets/capas/quadrafc.jpg",
+   "seo_title": "QuadraFC: sua pelada no telão",
+   "seo_desc": "Sorteio de times, placar ao vivo na TV, quem ganha fica, rateio da quadra e do churrasco, campeonatos e TV do bar. Grátis, direto no celular."
   },
   {
    "slug": "areia-scout",
@@ -63,7 +67,9 @@
    "group": "esporte",
    "gratis": true,
    "icon": "/assets/icons/areia-scout.png",
-   "capa": "/assets/capas/areia-scout.jpg"
+   "capa": "/assets/capas/areia-scout.jpg",
+   "seo_title": "Areia Scout: scout de vôlei de areia",
+   "seo_desc": "Estatísticas de jogo e treino, placar na TV, torneios, eventos e caixa para a sua dupla de vôlei de areia. Instale grátis no celular."
   },
   {
    "slug": "volei-6",
@@ -81,7 +87,9 @@
    "group": "esporte",
    "gratis": false,
    "icon": "/assets/icons/volei-6.png",
-   "capa": "/assets/capas/volei-6.jpg"
+   "capa": "/assets/capas/volei-6.jpg",
+   "seo_title": "Vôlei 6: scout de vôlei na palma da mão",
+   "seo_desc": "Scout de vôlei de quadra: jogo ao vivo, estatísticas, agendas médica, de fisioterapia e de treino, comissão técnica e torcida, na palma da mão."
   },
   {
    "slug": "achados-de-condominios",
@@ -99,7 +107,9 @@
    "group": "condominio",
    "gratis": true,
    "icon": "/assets/icons/achados-de-condominios.png",
-   "capa": "/assets/capas/achados-de-condominios.jpg"
+   "capa": "/assets/capas/achados-de-condominios.jpg",
+   "seo_title": "Achados de Condomínios: compre, venda e doe",
+   "seo_desc": "Compre, venda, doe e encontre no seu condomínio e nos vizinhos. Tem coisa boa esperando perto de você. Grátis, direto no celular."
   },
   {
    "slug": "smart-finance-family",
@@ -117,7 +127,9 @@
    "group": "financas",
    "gratis": false,
    "icon": "/assets/icons/smart-finance-family.png",
-   "capa": "/assets/capas/smart-finance-family.jpg"
+   "capa": "/assets/capas/smart-finance-family.jpg",
+   "seo_title": "Smart Finance Family: finanças da família",
+   "seo_desc": "Gestão financeira familiar: importe seus extratos e deixe a análise inteligente mostrar para onde o dinheiro vai. Com backup criptografado."
   },
   {
    "slug": "imperio-das-maquinas",
@@ -135,7 +147,9 @@
    "group": "jogos",
    "gratis": true,
    "icon": "/assets/icons/imperio-das-maquinas.png",
-   "capa": "/assets/capas/imperio-das-maquinas.jpg"
+   "capa": "/assets/capas/imperio-das-maquinas.jpg",
+   "seo_title": "Império das Máquinas: simulador de máquinas pesadas",
+   "seo_desc": "Simulador de gestão de máquinas pesadas: pegue contratos, controle o risco e construa seu império. Risco não é sorte, é gestão. Jogue grátis."
   },
   {
    "slug": "gemmo",
@@ -153,7 +167,9 @@
    "group": "jogos",
    "gratis": true,
    "icon": "/assets/icons/gemmo.png",
-   "capa": "/assets/capas/gemmo.jpg"
+   "capa": "/assets/capas/gemmo.jpg",
+   "seo_title": "Gemmo Combo: o jogo de combinar gemas",
+   "seo_desc": "Combine gemas, restaure o Palácio de Cristal e divirta-se com o Gemmo! Mais de 300 fases, grátis, direto no celular."
   },
   {
    "slug": "rio-em-chamas-3d",
@@ -186,7 +202,9 @@
    "group": "jogos",
    "gratis": true,
    "icon": "/assets/icons/telegame-77.png",
-   "capa": "/assets/capas/telegame-77.jpg"
+   "capa": "/assets/capas/telegame-77.jpg",
+   "seo_title": "Telegame 77: o clássico de raquete e bola em 3D",
+   "seo_desc": "O clássico jogo de raquete e bola, agora em 3D no seu celular. Paredão, Tênis, Futebol e Barreira, campeonato, conquistas e ranking. Grátis, sem internet."
   },
   {
    "slug": "hoopix",
@@ -204,7 +222,9 @@
    "group": "jogos",
    "gratis": false,
    "icon": "/assets/icons/hoopix.png",
-   "capa": "/assets/capas/hoopix.jpg"
+   "capa": "/assets/capas/hoopix.jpg",
+   "seo_title": "Hoopix: do bairro à LMB, jogo de basquete",
+   "seo_desc": "Hoopix: do bairro à LMB. Monte seu time de basquete e vire campeão mundial. Dá para chegar lá? Abra e descubra."
   }
  ],
  "groups": [

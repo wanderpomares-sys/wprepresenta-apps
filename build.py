@@ -13,7 +13,7 @@ HOJE = date.today().isoformat()
 POR_SLUG = {a["slug"]: a for a in A}
 VERSAO = HOJE.replace("-", "")
 
-SHARE_DESC = "Apps e jogos para o celular: pelada, vôlei, pets, finanças da família, condomínio e jogos. Abra e escolha o seu."
+SHARE_DESC = "Apps e jogos para o celular: pelada, vôlei de areia e de quadra, pets, finanças da família, condomínio e jogos. Baixe na Google Play ou use no navegador."
 
 
 def ld(obj):
@@ -174,12 +174,10 @@ for a in lista:
     urls.append((p, "0.8"))
     g = G[a["group"]]
     jogo = a["group"] == "jogos"
-    app_ld = {"@context": "https://schema.org", "@type": "VideoGame" if jogo else "SoftwareApplication",
-              "name": a["name"], "description": f'{a["tagline"]} {a["description"]}', "url": f"{U}{p}",
+    app_ld = {"@context": "https://schema.org", "@type": "SoftwareApplication",
+              "name": a["name"], "description": a["seo_desc"], "url": f"{U}{p}",
               "image": f'{U}{a["capa"]}', "applicationCategory": "GameApplication" if jogo else "LifestyleApplication",
               "operatingSystem": "Android, navegador", "inLanguage": "pt-BR", "publisher": {"@type": "Organization", "name": S["name"], "url": U + "/"}}
-    if jogo:
-        app_ld["gamePlatform"] = ["Celular", "Navegador"]
     if a.get("play"):
         app_ld["installUrl"] = a["play"]
     if a.get("gratis"):
@@ -188,8 +186,8 @@ for a in lista:
         {"@type": "ListItem", "position": 1, "name": "Início", "item": U + "/"},
         {"@type": "ListItem", "position": 2, "name": a["name"], "item": f"{U}{p}"}]})
     outros = [o for o in ordem if o is not a]
-    titulo = f'{a["name"]}: {a["tagline"].rstrip(".")} | {S["name"]}'
-    desc = f'{a["tagline"]} {a["description"]}'
+    titulo = a["seo_title"]
+    desc = a["seo_desc"]
     pg = head(titulo, desc, p, a["capa"], f'{a["name"]}: {a["tagline"]}', ld(app_ld) + "\n" + trilha) + f'''
 <section class="app-topo" style="background:linear-gradient(180deg,{g["tint"]} 0,{g["tint"]} 62%,var(--nevoa) 100%)"><div class="miolo">
 <p class="trilha"><a href="/">Início</a> / <a href="/#g-{a["group"]}">{E(g["name"])}</a> / {E(a["name"])}</p>
