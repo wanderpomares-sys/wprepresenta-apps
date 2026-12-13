@@ -1,1 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#1D5FD8"/><path d="M12 20h7l4 18 5-18h6l5 18 4-18h7l-8 26h-6l-5-17-5 17h-6z" fill="#fff"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs>
+<linearGradient id="aro" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FA8F5"/><stop offset=".45" stop-color="#2B5BC4"/><stop offset="1" stop-color="#0B1E4A"/></linearGradient>
+<radialGradient id="bg" cx=".35" cy=".25" r=".95"><stop offset="0" stop-color="#2A4E9E"/><stop offset=".55" stop-color="#14295E"/><stop offset="1" stop-color="#0A1636"/></radialGradient>
+<linearGradient id="brilho" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="ouro" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF1BF"/><stop offset=".45" stop-color="#FFC94D"/><stop offset="1" stop-color="#E39A1B"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="62" height="62" rx="16" fill="url(#aro)"/>
+<rect x="3" y="3" width="58" height="58" rx="14" fill="url(#bg)"/>
+<path d="M5 17C5 10 10 5 17 5h30c7 0 12 5 12 12v5C44 28 20 28 5 23z" fill="url(#brilho)"/>
+<g transform="translate(0,2.4)"><path d="M12 19h7.2l4.2 17.5L28.6 19h6.8l5.2 17.5L44.8 19H52l-8.6 27h-6.4L32 29.6 27 46h-6.4z" fill="#050C22" opacity=".6"/></g>
+<g transform="translate(0,1.2)"><path d="M12 19h7.2l4.2 17.5L28.6 19h6.8l5.2 17.5L44.8 19H52l-8.6 27h-6.4L32 29.6 27 46h-6.4z" fill="#A8650A"/></g>
+<path d="M12 19h7.2l4.2 17.5L28.6 19h6.8l5.2 17.5L44.8 19H52l-8.6 27h-6.4L32 29.6 27 46h-6.4z" fill="url(#ouro)"/>
+<path d="M12 19h7.2l.4 1.5h-7.1zM28.6 19h6.8l.45 1.5h-7.7zM44.8 19H52l-.5 1.5h-7.1z" fill="#FFFBE8"/>
+</svg>
