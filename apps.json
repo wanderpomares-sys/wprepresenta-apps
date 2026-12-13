@@ -159,12 +159,16 @@
    "name": "Telegame 77",
    "category": "Jogos",
    "color": "#e3e3d3",
-   "tagline": "Jogos no estilo retrô",
-   "description": "Em breve.",
-   "url": "",
+   "tagline": "Aquele clima de jogo antigo está de volta.",
+   "description": "Lembra da sensação de ligar o console e jogar sem pressa? Abra e reviva.",
+   "url": "https://telegame77.com.br",
    "play": "",
-   "status": "soon",
-   "keywords": []
+   "status": "live",
+   "keywords": [
+    "jogo retrô",
+    "jogos clássicos",
+    "jogos antigos"
+   ]
   },
   {
    "slug": "hoopix",
