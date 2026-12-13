@@ -58,8 +58,9 @@ def head(title, desc, path, image, image_alt, extra="", noindex=False, img_w=120
 <body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 <header class="topo"><div class="miolo">
-<a class="marca" href="/"><img src="/assets/favicon.svg" alt="" width="32" height="32">{E(S['name'])}</a>
+<a class="marca" href="/" aria-label="{E(S['name'])}, início"><img src="/assets/favicon.svg" alt="" width="36" height="36"><span class="marca-txt"><b>WP Representa</b><small>Apps</small></span></a>
 <nav class="menu" aria-label="Principal"><a href="/#apps">Apps</a><a href="/#empresa">Empresa</a><a href="/#contato">Contato</a></nav>
+<a class="topo-cta" href="/#apps">Ver os apps</a>
 </div></header>
 <main id="conteudo">
 '''
@@ -148,7 +149,7 @@ home = head(f'{S["name"]}: aplicativos e jogos para celular', SHARE_DESC, "/", "
 <div>
 <h1>{E(S["tagline"])}</h1>
 <p class="sub">{E(S["description"])}</p>
-<div class="acoes"><a class="botao" href="#apps">Ver os apps</a><span class="nota">{len(A)} apps, de pelada a finanças</span></div>
+<div class="acoes"><a class="botao" href="#apps">Conhecer os apps</a><span class="nota">{len(A)} apps, de pelada a finanças</span></div>
 </div>
 <div class="celular" aria-label="Todos os apps"><div class="tela"><span class="hora" aria-hidden="true">9:41</span>{grade(ordem[4:])}<div class="doca">{grade(ordem[:4])}</div></div></div>
 </div></section>
