@@ -28,7 +28,7 @@
    "icon": "/assets/icons/baba-do-pet.png",
    "capa": "/assets/capas/baba-do-pet.jpg",
    "seo_title": "Babá do Pet: vacinas, ração, peso e gastos do pet",
-   "seo_desc": "Vacinas, ração, peso e gastos do seu pet num só lugar. Já parou para pensar em quanto você gasta com o seu pet? Abra o Babá do Pet e veja."
+   "seo_desc": "Vacinas, ração, peso, banho, remédio, passeio, consulta e gastos do seu pet num só lugar. Quanto você gasta com o seu pet? Abra o Babá do Pet e descubra."
   },
   {
    "slug": "quadrafc",
@@ -49,7 +49,7 @@
    "icon": "/assets/icons/quadrafc.png",
    "capa": "/assets/capas/quadrafc.jpg",
    "seo_title": "QuadraFC: sua pelada de futebol no telão",
-   "seo_desc": "App de futebol de quadra: sorteio de times, placar ao vivo na TV, quem ganha fica, rateio da quadra e do churrasco, campeonatos e TV do bar. Grátis."
+   "seo_desc": "App de futebol de quadra: sorteio de times, placar ao vivo na TV, quem ganha fica, rateio da quadra e do churrasco, campeonatos e TV do bar. Grátis no celular."
   },
   {
    "slug": "areia-scout",
@@ -69,7 +69,7 @@
    "icon": "/assets/icons/areia-scout.png",
    "capa": "/assets/capas/areia-scout.jpg",
    "seo_title": "Areia Scout: scout de vôlei de areia",
-   "seo_desc": "Estatísticas de jogo e treino, placar na TV, torneios, eventos e caixa para a sua dupla de vôlei de areia. Instale grátis no celular."
+   "seo_desc": "Scout de vôlei de areia: estatísticas de jogo e treino, placar na TV, torneios, eventos e caixa para a sua dupla de vôlei de areia. Instale grátis no celular."
   },
   {
    "slug": "volei-6",
@@ -89,7 +89,7 @@
    "icon": "/assets/icons/volei-6.png",
    "capa": "/assets/capas/volei-6.jpg",
    "seo_title": "Vôlei 6: scout de vôlei na palma da mão",
-   "seo_desc": "Scout de vôlei de quadra: jogo ao vivo, estatísticas, agendas médica, de fisioterapia e de treino, comissão técnica e torcida, na palma da mão."
+   "seo_desc": "Scout de vôlei de quadra: jogo ao vivo com rodízio e líbero, estatísticas, agendas médica, de fisioterapia e de treino, comissão técnica e torcida. No celular."
   },
   {
    "slug": "achados-de-condominios",
@@ -109,7 +109,7 @@
    "icon": "/assets/icons/achados-de-condominios.png",
    "capa": "/assets/capas/achados-de-condominios.jpg",
    "seo_title": "Achados de Condomínios: compre, venda e doe",
-   "seo_desc": "Compre, venda, doe e encontre no seu condomínio e nos vizinhos. Tem coisa boa esperando perto de você. Grátis, direto no celular."
+   "seo_desc": "Compre, venda, doe e encontre no seu condomínio e nos vizinhos: vendas, doações, vagas de garagem, serviços e muito mais. Grátis, direto no seu celular."
   },
   {
    "slug": "smart-finance-family",
@@ -129,7 +129,7 @@
    "icon": "/assets/icons/smart-finance-family.png",
    "capa": "/assets/capas/smart-finance-family.jpg",
    "seo_title": "Smart Finance Family: finanças da família",
-   "seo_desc": "Gestão financeira familiar: importe seus extratos e deixe a análise inteligente mostrar para onde o dinheiro vai. Com backup criptografado."
+   "seo_desc": "Gestão financeira familiar: importe extratos e veja para onde o dinheiro vai, com análise inteligente e backup criptografado. 7 dias grátis, sem cartão."
   },
   {
    "slug": "imperio-das-maquinas",
@@ -149,7 +149,7 @@
    "icon": "/assets/icons/imperio-das-maquinas.png",
    "capa": "/assets/capas/imperio-das-maquinas.jpg",
    "seo_title": "Império das Máquinas: simulador de máquinas pesadas",
-   "seo_desc": "Simulador de gestão de máquinas pesadas: pegue contratos, controle o risco e construa seu império. Risco não é sorte, é gestão. Jogue grátis."
+   "seo_desc": "Simulador de gestão de máquinas pesadas: pegue contratos, controle o risco e construa seu império. Risco não é sorte, é gestão. Jogue grátis no celular."
   },
   {
    "slug": "gemmo",
@@ -169,7 +169,7 @@
    "icon": "/assets/icons/gemmo.png",
    "capa": "/assets/capas/gemmo.jpg",
    "seo_title": "Gemmo Combo: o jogo de combinar gemas",
-   "seo_desc": "Combine gemas com o Gemmo e restaure o Palácio de Cristal. Mais de 300 fases, peças especiais e presente diário. Grátis, direto no celular."
+   "seo_desc": "Combine gemas com o Gemmo e restaure o Palácio de Cristal. Mais de 300 fases, gema listrada, bomba, gema arco-íris e presente diário. Grátis no celular."
   },
   {
    "slug": "rio-em-chamas-3d",
@@ -224,7 +224,7 @@
    "icon": "/assets/icons/hoopix.png",
    "capa": "/assets/capas/hoopix.jpg",
    "seo_title": "Hoopix: jogo de gestão de basquete, do bairro à LMB",
-   "seo_desc": "Jogo de gestão de basquete: monte seu time, treine, escale e suba da Liga de Bairro até a LMB para conquistar a Copa dos Campeões Mundiais."
+   "seo_desc": "Jogo de gestão de basquete: monte seu time, treine, escale e suba da Liga de Bairro até a LMB para conquistar a Copa dos Campeões Mundiais. Você chega lá?"
   }
  ],
  "groups": [
