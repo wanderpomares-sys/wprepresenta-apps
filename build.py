@@ -39,7 +39,7 @@ def head(title, desc, path, image, image_alt, extra="", noindex=False, img_w=120
 <link rel="manifest" href="/manifest.webmanifest?v=4">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=3">
 <link rel="preload" href="/assets/fonts/bricolage.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="/style.css?v={VERSAO}">
+<link rel="stylesheet" href="/style.css?v={VERSAO}b">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="{E(S['name'])}">
@@ -114,6 +114,21 @@ def grade(apps, eager=True):
     return f'<ul class="grade">{"".join(itens)}</ul>'
 
 
+def lista_rapida(apps):
+    linhas = []
+    for a in apps:
+        if pagina_app(a):
+            href, extra = f'/apps/{a["slug"]}/', ''
+        else:
+            href, extra = destino(a), '<span class="lr-tag">Em breve</span>'
+        linhas.append(f'<li><a href="{E(href)}"><img src="{a["icon"]}" alt="" width="44" height="44" loading="lazy">'
+                      f'<span class="lr-txt"><b>{E(a["name"])}</b><small>{E(a["tagline"])}</small></span>{extra}</a></li>')
+    pilha = "".join(f'<img src="{a["icon"]}" alt="" width="28" height="28">' for a in apps[:4])
+    return f'''<details class="lista-rapida"><summary><span class="lr-pilha" aria-hidden="true">{pilha}</span>
+<span class="lr-tit">Todos os apps <em>{len(apps)}</em></span><span class="lr-seta" aria-hidden="true"></span></summary>
+<ul>{"".join(linhas)}</ul></details>'''
+
+
 # ---------- página inicial ----------
 ordem = [POR_SLUG[s] for s in D["home_order"]]
 
@@ -148,6 +163,7 @@ home_ld = ld({"@context": "https://schema.org", "@graph": [
 
 home = head(f'{S["name"]}: aplicativos e jogos para celular', SHARE_DESC, "/", "/assets/compartilhar.jpg?v=3",
             "Ícones dos apps da WP Representa Apps", home_ld) + f'''
+<div class="miolo lr-miolo">{lista_rapida(ordem)}</div>
 <section class="abertura"><div class="miolo">
 <div>
 <h1>{E(S["tagline"])}</h1>
