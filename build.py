@@ -25,9 +25,8 @@ def ico(a): return f'<div class="ico" style="background:{a["color"]}" aria-hidde
 def buttons(a):
     b = []
     if a["status"] == "soon":
-        b.append('<span class="btn off">Em breve</span>')
-        if a.get("testUrl"): b.append(f'<a class="btn alt" href="{E(a["testUrl"])}" rel="noopener">Testar versão de teste</a>')
-        return "".join(b)
+        if a.get("testUrl"): return f'<a class="btn" href="{E(a["testUrl"])}" rel="noopener">{E(a["name"])}</a>'
+        return '<span class="btn off">Em breve</span>'
     href = a.get("play") or a.get("url")
     return f'<a class="btn" href="{E(href)}" rel="noopener">{E(a["name"])}</a>'
 
@@ -65,7 +64,7 @@ for a in live:
 {ico(a)}<h1>{E(a["name"])}: {E(a["tagline"].rstrip("."))}</h1><p class="lead">{E(a["description"])}</p>
 <div class="row">{buttons(a)}</div>
 <h3>Sobre o {E(a["name"])}</h3><p>{E(a["description"])} Disponível para celular e também no navegador, sem complicação.</p>
-{f'<p class="tag">Palavras-chave: {E(kw)}</p>' if kw else ""}
+
 <h3>Veja também</h3><ul>{more}</ul></div></main>'''
     os.makedirs(f"{OUT}/apps/{a['slug']}")
     open(f"{OUT}/apps/{a['slug']}/index.html","w",encoding="utf-8").write(

@@ -15,16 +15,15 @@
    "name": "Babá do Pet",
    "category": "Pets",
    "color": "#cfe8d5",
-   "tagline": "Seu pet vai agradecer. Descubra por quê.",
-   "description": "Tem coisa no dia a dia do seu pet que você nem imaginava poder organizar. Abra e veja.",
+   "tagline": "Vacinas, ração, peso e gastos do seu pet. Tudo num lugar só.",
+   "description": "Já parou para pensar em quanto você gasta com o seu pet? Abra e veja.",
    "url": "https://babadopet.com.br",
    "play": "https://play.google.com/store/apps/details?id=br.com.babadopet.twa",
    "status": "live",
    "keywords": [
     "app para pets",
-    "cuidados com cachorro",
-    "cuidados com gato",
-    "lembretes pet"
+    "vacinas do pet",
+    "controle de gastos com pet"
    ]
   },
   {
@@ -32,16 +31,16 @@
    "name": "QuadraFC",
    "category": "Esportes",
    "color": "#d6e6f7",
-   "tagline": "A pelada nunca mais vai ser a mesma.",
-   "description": "Time, placar, rateio e até a TV do bar. Entre na quadra e descubra tudo que cabe aqui. Grátis.",
+   "tagline": "Sua pelada no telão.",
+   "description": "Sorteio de times, placar ao vivo na TV, quem ganha fica, rateio da quadra e do churrasco. Entre na quadra e descubra o resto. Grátis.",
    "url": "https://quadrafc.com.br",
    "play": "",
    "status": "live",
    "keywords": [
-    "app futebol de quadra",
-    "organizar pelada",
-    "campeonato de quadra",
-    "rateio pelada"
+    "app de pelada",
+    "sorteio de times",
+    "rateio da quadra",
+    "futebol de quadra"
    ]
   },
   {
@@ -49,16 +48,15 @@
    "name": "Areia Scout",
    "category": "Esportes",
    "color": "#f7e6c4",
-   "tagline": "Cada ponto na areia conta. Já viu os seus?",
-   "description": "Veja seu jogo de um jeito que o olho não enxerga. Abra e descubra.",
+   "tagline": "Estatísticas de jogo e treino para a sua dupla de vôlei de areia.",
+   "description": "Placar na TV, torneios, eventos e caixa. Veja o que o seu jogo mostra quando alguém conta os pontos. Grátis.",
    "url": "https://areiascout.com.br",
    "play": "",
    "status": "live",
    "keywords": [
-    "scout vôlei de praia",
-    "estatísticas vôlei de areia",
-    "app para duplas",
-    "torneio de vôlei de areia"
+    "scout vôlei de areia",
+    "estatísticas vôlei de praia",
+    "torneio de duplas"
    ]
   },
   {
@@ -66,14 +64,15 @@
    "name": "Vôlei 6",
    "category": "Esportes",
    "color": "#e6dcf5",
-   "tagline": "Seu time de vôlei vai ficar mais afiado.",
-   "description": "Cada saque, cada ataque, cada rodízio, tudo registrado. Abra e descubra o que o seu time ainda não viu.",
-   "url": "https://volei6.com.br",
+   "tagline": "Scout de vôlei de quadra na palma da mão.",
+   "description": "Jogo ao vivo, estatísticas, agendas e comissão técnica. Abra e veja o que o seu time ainda não está enxergando.",
+   "url": "https://www.volei6.com.br",
    "play": "",
    "status": "live",
    "keywords": [
     "scout vôlei de quadra",
-    "estatísticas vôlei 6x6"
+    "estatísticas de vôlei",
+    "vôlei 6x6"
    ]
   },
   {
@@ -81,15 +80,15 @@
    "name": "Achados de Condomínios",
    "category": "Comunidade",
    "color": "#f7d9d9",
-   "tagline": "Tem um achado esperando no seu condomínio.",
-   "description": "O que o vizinho do 302 está vendendo? Abra e descubra.",
+   "tagline": "Compre, venda, doe e encontre no seu condomínio.",
+   "description": "Tem coisa boa esperando nos vizinhos. Abra e descubra o que está à venda perto de você. Grátis.",
    "url": "https://achadosdecondominios.com.br",
    "play": "",
    "status": "live",
    "keywords": [
-    "anúncios condomínio",
+    "classificados de condomínio",
     "vender para vizinhos",
-    "classificados condomínio"
+    "doar no condomínio"
    ]
   },
   {
@@ -97,15 +96,15 @@
    "name": "Smart Finance Family",
    "category": "Finanças",
    "color": "#d5ecec",
-   "tagline": "A conta da casa fecha. Veja como.",
-   "description": "Sua família e suas finanças, finalmente no mesmo lugar. Abra e veja como é simples.",
+   "tagline": "Gestão financeira da família, do extrato à análise.",
+   "description": "Importe seus extratos e deixe a análise inteligente mostrar para onde o dinheiro vai. Com backup criptografado.",
    "url": "https://smartfinancefamily.com.br",
    "play": "",
    "status": "live",
    "keywords": [
-    "controle financeiro familiar",
-    "app de finanças",
-    "orçamento da família"
+    "finanças da família",
+    "importar extrato",
+    "controle financeiro familiar"
    ]
   },
   {
@@ -113,16 +112,15 @@
    "name": "Império das Máquinas",
    "category": "Jogos",
    "color": "#f2e3cf",
-   "tagline": "Você aguenta o peso de comandar um império?",
-   "description": "Máquinas pesadas, contratos e decisões que custam caro. Abra e veja até onde você chega.",
+   "tagline": "Risco não é sorte, é gestão.",
+   "description": "Pegue contratos, controle o risco e construa seu império de máquinas pesadas. Até onde você chega? Grátis.",
    "url": "https://imperiodasmaquinaspesadas.com.br",
    "play": "",
    "status": "live",
    "keywords": [
-    "jogo de máquinas pesadas",
+    "simulador de máquinas pesadas",
     "jogo de gestão",
-    "jogo de estratégia",
-    "simulador de empresa"
+    "jogo de contratos"
    ]
   },
   {
@@ -130,15 +128,15 @@
    "name": "Gemmo",
    "category": "Jogos",
    "color": "#e9d9f3",
-   "tagline": "Só mais uma fase… será?",
-   "description": "Combine, estoure, repita. Difícil largar. Abra e comprove.",
+   "tagline": "Combine gemas e restaure o Palácio de Cristal.",
+   "description": "Mais de 300 fases esperando por você. Grátis, direto no celular.",
    "url": "https://gemmo.com.br",
    "play": "",
    "status": "live",
    "keywords": [
+    "jogo de combinar gemas",
     "jogo match 3",
-    "jogo de gemas",
-    "quebra-cabeça"
+    "jogo de fases"
    ]
   },
   {
@@ -146,11 +144,11 @@
    "name": "Rio em Chamas 3D",
    "category": "Jogos",
    "color": "#f7ddcf",
-   "tagline": "Pilote um avião sobre o rio em 3D",
-   "description": "Jogo de avião sobre um rio, em 3D, com visão de cabine e mapa retrô.",
+   "tagline": "Pilote um caça sobre o rio e derrube as pontes.",
+   "description": "Em 3D, com visão de cabine e 10 fases.",
    "url": "",
    "play": "",
-   "testUrl": "",
+   "testUrl": "https://wanderpomares-sys.github.io/Rio-De-Fogo-Game/",
    "status": "soon",
    "keywords": []
   },
@@ -159,15 +157,15 @@
    "name": "Telegame 77",
    "category": "Jogos",
    "color": "#e3e3d3",
-   "tagline": "Aquele clima de jogo antigo está de volta.",
-   "description": "Lembra da sensação de ligar o console e jogar sem pressa? Abra e reviva.",
+   "tagline": "A disputa que começou em 1977, agora em 3D.",
+   "description": "Paredão, Tênis, Futebol e Barreira. Qual deles vai te prender? Grátis e funciona sem internet.",
    "url": "https://telegame77.com.br",
    "play": "",
    "status": "live",
    "keywords": [
+    "jogo de raquete e bola",
     "jogo retrô",
-    "jogos clássicos",
-    "jogos antigos"
+    "jogo estilo pong"
    ]
   },
   {
@@ -175,12 +173,16 @@
    "name": "Hoopix",
    "category": "Jogos",
    "color": "#d9e6d3",
-   "tagline": "Tem uma novidade te esperando. Quer ver?",
-   "description": "Abra o Hoopix e descubra o que está por trás do nome.",
+   "tagline": "Do bairro à LMB.",
+   "description": "Monte seu time de basquete e vire campeão mundial. Dá para chegar lá?",
    "url": "https://hoopix.com.br",
    "play": "",
    "status": "live",
-   "keywords": []
+   "keywords": [
+    "jogo de basquete",
+    "montar time de basquete",
+    "jogo de gestão de basquete"
+   ]
   }
  ]
 }
