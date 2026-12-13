@@ -66,11 +66,11 @@
    "name": "Vôlei 6",
    "category": "Esportes",
    "color": "#e6dcf5",
-   "tagline": "Scout de vôlei de quadra 6x6",
-   "description": "Scout e estatísticas para o vôlei de quadra 6x6.",
-   "url": "",
+   "tagline": "Seu time de vôlei vai ficar mais afiado.",
+   "description": "Cada saque, cada ataque, cada rodízio, tudo registrado. Abra e descubra o que o seu time ainda não viu.",
+   "url": "https://volei6.com.br",
    "play": "",
-   "status": "soon",
+   "status": "live",
    "keywords": [
     "scout vôlei de quadra",
     "estatísticas vôlei 6x6"
