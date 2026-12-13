@@ -33,8 +33,11 @@ def head(title, desc, path, image, image_alt, extra="", noindex=False, img_w=120
 <link rel="canonical" href="{U}{path}">
 <meta name="theme-color" content="#F3F5F9">
 <meta name="google-site-verification" content="3QZAj3a8KIga-3xISkt9A2uTwnG4x-6yoonYllILxy0">
-<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="icon" href="/assets/favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="/assets/icon-96.png?v=3" sizes="96x96" type="image/png">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="manifest" href="/manifest.webmanifest?v=3">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=3">
 <link rel="preload" href="/assets/fonts/bricolage.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="/style.css?v={VERSAO}">
 <meta property="og:type" content="website">
@@ -134,7 +137,7 @@ for gid, g in G.items():
 lista = [a for a in ordem if pagina_app(a)]
 home_ld = ld({"@context": "https://schema.org", "@graph": [
     {"@type": "Organization", "@id": f"{U}/#empresa", "name": S["name"], "legalName": S["company"], "url": U + "/",
-     "logo": f"{U}/assets/apple-touch-icon.png", "email": S["email"], "taxID": S["cnpj"],
+     "logo": f"{U}/assets/icon-512.png", "email": S["email"], "taxID": S["cnpj"],
      "address": {"@type": "PostalAddress", "streetAddress": "Av. Itapeva, 636, sala 01, 16º andar", "addressLocality": "São Paulo",
                  "addressRegion": "SP", "postalCode": "01332-000", "addressCountry": "BR"}},
     {"@type": "WebSite", "@id": f"{U}/#site", "name": S["name"], "url": U + "/", "inLanguage": "pt-BR", "publisher": {"@id": f"{U}/#empresa"}},
