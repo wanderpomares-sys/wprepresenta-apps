@@ -155,7 +155,7 @@
    "slug": "gemmo",
    "name": "Gemmo",
    "tagline": "Combine gemas e restaure o Palácio de Cristal.",
-   "description": "Mais de 300 fases esperando por você. Grátis, direto no celular.",
+   "description": "Mais de 300 fases, gema listrada, bomba e a gema arco-íris. Cada estrela ajuda a restaurar o palácio. Até onde você chega? Grátis.",
    "url": "https://gemmo.com.br",
    "play": "",
    "status": "live",
@@ -169,7 +169,7 @@
    "icon": "/assets/icons/gemmo.png",
    "capa": "/assets/capas/gemmo.jpg",
    "seo_title": "Gemmo Combo: o jogo de combinar gemas",
-   "seo_desc": "Combine gemas, restaure o Palácio de Cristal e divirta-se com o Gemmo! Mais de 300 fases, grátis, direto no celular."
+   "seo_desc": "Combine gemas com o Gemmo e restaure o Palácio de Cristal. Mais de 300 fases, peças especiais e presente diário. Grátis, direto no celular."
   },
   {
    "slug": "rio-em-chamas-3d",
@@ -210,7 +210,7 @@
    "slug": "hoopix",
    "name": "Hoopix",
    "tagline": "Do bairro à LMB.",
-   "description": "Monte seu time de basquete e vire campeão mundial. Dá para chegar lá?",
+   "description": "Comece na Liga de Bairro: treine, escale, cuide do cansaço e dos egos do elenco. Só o campeão sobe. Você chega à Copa dos Campeões Mundiais?",
    "url": "https://hoopix.com.br",
    "play": "",
    "status": "live",
@@ -223,8 +223,8 @@
    "gratis": false,
    "icon": "/assets/icons/hoopix.png",
    "capa": "/assets/capas/hoopix.jpg",
-   "seo_title": "Hoopix: do bairro à LMB, jogo de basquete",
-   "seo_desc": "Hoopix: do bairro à LMB. Monte seu time de basquete e vire campeão mundial. Dá para chegar lá? Abra e descubra."
+   "seo_title": "Hoopix: jogo de gestão de basquete, do bairro à LMB",
+   "seo_desc": "Jogo de gestão de basquete: monte seu time, treine, escale e suba da Liga de Bairro até a LMB para conquistar a Copa dos Campeões Mundiais."
   }
  ],
  "groups": [
