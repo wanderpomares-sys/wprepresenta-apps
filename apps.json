@@ -33,8 +33,8 @@
   {
    "slug": "quadrafc",
    "name": "QuadraFC",
-   "tagline": "Sua pelada no telão.",
-   "description": "Sorteio de times, placar ao vivo na TV, quem ganha fica, rateio da quadra e do churrasco. Entre na quadra e descubra o resto. Grátis.",
+   "tagline": "Sua pelada de futebol no telão.",
+   "description": "Futebol de quadra com sorteio de times, placar ao vivo na TV, quem ganha fica, rateio da quadra e do churrasco. Entre na quadra e descubra o resto. Grátis.",
    "url": "https://quadrafc.com.br",
    "play": "",
    "status": "live",
@@ -48,8 +48,8 @@
    "gratis": true,
    "icon": "/assets/icons/quadrafc.png",
    "capa": "/assets/capas/quadrafc.jpg",
-   "seo_title": "QuadraFC: sua pelada no telão",
-   "seo_desc": "Sorteio de times, placar ao vivo na TV, quem ganha fica, rateio da quadra e do churrasco, campeonatos e TV do bar. Grátis, direto no celular."
+   "seo_title": "QuadraFC: sua pelada de futebol no telão",
+   "seo_desc": "App de futebol de quadra: sorteio de times, placar ao vivo na TV, quem ganha fica, rateio da quadra e do churrasco, campeonatos e TV do bar. Grátis."
   },
   {
    "slug": "areia-scout",
