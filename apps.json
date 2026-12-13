@@ -1,0 +1,182 @@
+{
+ "site": {
+  "url": "https://www.wprepresenta-apps.com.br",
+  "name": "WP Representa Apps",
+  "email": "contato@wprepresenta-apps.com.br",
+  "tagline": "Aplicativos simples, úteis e que respeitam a sua privacidade.",
+  "description": "Desenvolvemos e publicamos apps para celular pensados para o dia a dia: jogos, esportes, finanças, pets e comunidade. Baixe na Google Play ou use direto no navegador.",
+  "company": "WP Representações Comerciais",
+  "cnpj": "55.388.395/0001-33",
+  "address": "Av. Itapeva, 636, sala 01, 16º andar, Bela Vista, São Paulo/SP, CEP 01332-000"
+ },
+ "apps": [
+  {
+   "slug": "baba-do-pet",
+   "name": "Babá do Pet",
+   "category": "Pets",
+   "color": "#cfe8d5",
+   "tagline": "Cuidados com o seu pet em um só lugar",
+   "description": "Aplicativo para organizar os cuidados com cães e gatos: rotina, lembretes e informações do seu pet sempre à mão.",
+   "url": "https://babadopet.com.br",
+   "play": "https://play.google.com/store/apps/details?id=br.com.babadopet.twa",
+   "status": "live",
+   "keywords": [
+    "app para pets",
+    "cuidados com cachorro",
+    "cuidados com gato",
+    "lembretes pet"
+   ]
+  },
+  {
+   "slug": "quadrafc",
+   "name": "QuadraFC",
+   "category": "Esportes",
+   "color": "#d6e6f7",
+   "tagline": "Futebol de quadra: pelada, campeonato e rateio",
+   "description": "Organize a pelada e o campeonato da quadra: times, jogos, rateio de despesas, churrasco e placar para a TV do bar. Grátis.",
+   "url": "https://quadrafc.com.br",
+   "play": "",
+   "status": "live",
+   "keywords": [
+    "app futebol de quadra",
+    "organizar pelada",
+    "campeonato de quadra",
+    "rateio pelada"
+   ]
+  },
+  {
+   "slug": "areia-scout",
+   "name": "Areia Scout",
+   "category": "Esportes",
+   "color": "#f7e6c4",
+   "tagline": "Estatísticas de vôlei de areia para duplas e técnicos",
+   "description": "Registre jogos e treinos de vôlei de areia, acompanhe estatísticas da dupla e organize torneios, placar e agenda de quadras.",
+   "url": "https://areiascout.com.br",
+   "play": "",
+   "status": "live",
+   "keywords": [
+    "scout vôlei de praia",
+    "estatísticas vôlei de areia",
+    "app para duplas",
+    "torneio de vôlei de areia"
+   ]
+  },
+  {
+   "slug": "volei-6",
+   "name": "Vôlei 6",
+   "category": "Esportes",
+   "color": "#e6dcf5",
+   "tagline": "Scout de vôlei de quadra 6x6",
+   "description": "Scout e estatísticas para o vôlei de quadra 6x6.",
+   "url": "",
+   "play": "",
+   "status": "soon",
+   "keywords": [
+    "scout vôlei de quadra",
+    "estatísticas vôlei 6x6"
+   ]
+  },
+  {
+   "slug": "achados-de-condominios",
+   "name": "Achados de Condomínios",
+   "category": "Comunidade",
+   "color": "#f7d9d9",
+   "tagline": "Anúncios entre vizinhos do seu condomínio",
+   "description": "Compre, venda, doe e encontre serviços dentro do seu condomínio, entre vizinhos de confiança.",
+   "url": "https://achadosdecondominios.com.br",
+   "play": "",
+   "status": "live",
+   "keywords": [
+    "anúncios condomínio",
+    "vender para vizinhos",
+    "classificados condomínio"
+   ]
+  },
+  {
+   "slug": "smart-finance-family",
+   "name": "Smart Finance Family",
+   "category": "Finanças",
+   "color": "#d5ecec",
+   "tagline": "Finanças da família organizadas",
+   "description": "Controle as finanças da casa em família: receitas, despesas e metas em um app simples.",
+   "url": "https://smartfinancefamily.com.br",
+   "play": "",
+   "status": "live",
+   "keywords": [
+    "controle financeiro familiar",
+    "app de finanças",
+    "orçamento da família"
+   ]
+  },
+  {
+   "slug": "imperio-das-maquinas",
+   "name": "Império das Máquinas",
+   "category": "Jogos",
+   "color": "#f2e3cf",
+   "tagline": "Jogo de estratégia: gerencie sua empresa de máquinas pesadas",
+   "description": "Jogo de gestão em que você administra escavadeiras, tratores e caminhões, escolhe contratos, cuida da manutenção e gerencia riscos.",
+   "url": "https://imperiodasmaquinaspesadas.com.br",
+   "play": "",
+   "status": "live",
+   "keywords": [
+    "jogo de máquinas pesadas",
+    "jogo de gestão",
+    "jogo de estratégia",
+    "simulador de empresa"
+   ]
+  },
+  {
+   "slug": "gemmo",
+   "name": "Gemmo",
+   "category": "Jogos",
+   "color": "#e9d9f3",
+   "tagline": "Quebra-cabeça de combinar gemas",
+   "description": "Jogo de combinar gemas no estilo match-3, com fases e combos.",
+   "url": "https://gemmo.com.br",
+   "play": "",
+   "status": "live",
+   "keywords": [
+    "jogo match 3",
+    "jogo de gemas",
+    "quebra-cabeça"
+   ]
+  },
+  {
+   "slug": "rio-em-chamas-3d",
+   "name": "Rio em Chamas 3D",
+   "category": "Jogos",
+   "color": "#f7ddcf",
+   "tagline": "Pilote um avião sobre o rio em 3D",
+   "description": "Jogo de avião sobre um rio, em 3D, com visão de cabine e mapa retrô.",
+   "url": "",
+   "play": "",
+   "testUrl": "",
+   "status": "soon",
+   "keywords": []
+  },
+  {
+   "slug": "telegame-77",
+   "name": "Telegame 77",
+   "category": "Jogos",
+   "color": "#e3e3d3",
+   "tagline": "Jogos no estilo retrô",
+   "description": "Em breve.",
+   "url": "",
+   "play": "",
+   "status": "soon",
+   "keywords": []
+  },
+  {
+   "slug": "hoopix",
+   "name": "Hoopix",
+   "category": "Jogos",
+   "color": "#d9e6d3",
+   "tagline": "Novidade a caminho",
+   "description": "Em breve.",
+   "url": "",
+   "play": "",
+   "status": "soon",
+   "keywords": []
+  }
+ ]
+}
