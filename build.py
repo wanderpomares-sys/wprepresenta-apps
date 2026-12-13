@@ -28,9 +28,8 @@ def buttons(a):
         b.append('<span class="btn off">Em breve</span>')
         if a.get("testUrl"): b.append(f'<a class="btn alt" href="{E(a["testUrl"])}" rel="noopener">Testar versão de teste</a>')
         return "".join(b)
-    if a.get("play"): b.append(f'<a class="btn" href="{E(a["play"])}" rel="noopener">Baixar na Google Play</a>')
-    if a.get("url"): b.append(f'<a class="btn{" alt" if a.get("play") else ""}" href="{E(a["url"])}" rel="noopener">Abrir no navegador</a>')
-    return "".join(b)
+    href = a.get("play") or a.get("url")
+    return f'<a class="btn" href="{E(href)}" rel="noopener">{E(a["name"])}</a>'
 
 def card(a):
     live = a["status"] != "soon"

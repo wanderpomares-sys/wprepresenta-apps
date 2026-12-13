@@ -1,4 +1,3 @@
 Como atualizar o site
 1. Edite apps.json (um bloco por app). Para app na Play Store, preencha "play". Para sair do "Em breve", troque "status" para "live" e preencha "url".
-2. Rode: python3 build.py   (gera a pasta docs)
-3. Envie para o GitHub e ative GitHub Pages usando a pasta /docs.
+2. Rode: python3 build.py   (gera a pasta out; copie o conteudo dela para a raiz do repositorio)
