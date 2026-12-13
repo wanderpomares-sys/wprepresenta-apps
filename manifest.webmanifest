@@ -2,7 +2,7 @@
  "name": "WP Representa Apps",
  "short_name": "WP Apps",
  "start_url": "/",
- "display": "browser",
+ "display": "standalone",
  "background_color": "#F3F5F9",
  "theme_color": "#0B1E4A",
  "icons": [
@@ -22,5 +22,9 @@
    "type": "image/png",
    "purpose": "maskable"
   }
- ]
+ ],
+ "id": "/",
+ "scope": "/",
+ "description": "Todos os apps e jogos da WP Representa Apps num só lugar.",
+ "lang": "pt-BR"
 }

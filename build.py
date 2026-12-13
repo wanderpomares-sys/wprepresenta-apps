@@ -36,7 +36,7 @@ def head(title, desc, path, image, image_alt, extra="", noindex=False, img_w=120
 <link rel="icon" href="/assets/favicon.svg?v=3" type="image/svg+xml">
 <link rel="icon" href="/assets/icon-96.png?v=3" sizes="96x96" type="image/png">
 <link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
-<link rel="manifest" href="/manifest.webmanifest?v=3">
+<link rel="manifest" href="/manifest.webmanifest?v=4">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=3">
 <link rel="preload" href="/assets/fonts/bricolage.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="/style.css?v={VERSAO}">
@@ -74,6 +74,7 @@ def foot():
 <div><strong>{E(S['name'])}</strong><p>{E(S['company'])}</p><p>CNPJ {E(S['cnpj'])}</p></div>
 <div><p>{E(S['address'])}</p><p><a href="mailto:{S['email']}">{S['email']}</a></p><p><a href="/privacidade.html">Política de Privacidade</a></p><p>© {date.today().year} {E(S['name'])}. Todos os direitos reservados.</p></div>
 </div></footer>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js');</script>
 </body>
 </html>
 '''
