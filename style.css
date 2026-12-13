@@ -16,20 +16,11 @@ a:focus-visible,.botao:focus-visible{outline:3px solid var(--azul);outline-offse
 .miolo{max-width:1160px;margin:0 auto;padding:0 24px}
 
 /* topo */
-.topo{position:sticky;top:0;z-index:5;background:rgba(243,245,249,.82);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid rgba(18,28,43,.07)}
-.topo .miolo{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:72px}
-.marca{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--tinta);justify-self:start}
-.marca img{width:36px;height:36px;filter:drop-shadow(0 4px 8px rgba(29,95,216,.35))}
-.marca-txt{display:flex;flex-direction:column;line-height:1}
-.marca-txt b{font:800 18px/1 var(--display);letter-spacing:-.3px}
-.marca-txt small{font:600 12px/1 var(--texto);color:var(--tinta2);margin-top:4px;letter-spacing:.2px}
-.menu{display:flex;gap:4px;background:rgba(255,255,255,.75);border:1px solid rgba(18,28,43,.07);border-radius:999px;padding:4px}
-.menu a{color:var(--tinta2);text-decoration:none;font-weight:600;font-size:15px;padding:8px 16px;border-radius:999px;transition:background .15s,color .15s}
-.menu a:hover{color:var(--tinta);background:#fff}
-.topo-cta{justify-self:end;display:inline-flex;align-items:center;min-height:42px;padding:0 20px;border-radius:999px;background:var(--tinta);color:#fff;text-decoration:none;font-weight:700;font-size:15px;transition:background .15s}
-.topo-cta:hover{background:var(--azul)}
-@media (max-width:900px){.topo .miolo{grid-template-columns:1fr auto;height:64px}.menu{display:none}}
-@media (max-width:420px){.topo-cta{min-height:38px;padding:0 16px;font-size:14px}}
+.topo{position:sticky;top:0;z-index:5;background:rgba(243,245,249,.86);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent}
+.topo .miolo{display:flex;align-items:center;justify-content:space-between;height:68px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--tinta);font:700 19px/1 var(--display);letter-spacing:-.3px}
+.marca img{width:32px;height:32px}
+.menu{display:flex;gap:28px}.menu a{color:var(--tinta2);text-decoration:none;font-weight:600;font-size:15px}.menu a:hover{color:var(--tinta)}
 
 /* abertura */
 .abertura{padding:56px 0 88px}
@@ -126,5 +117,6 @@ a:focus-visible,.botao:focus-visible{outline:3px solid var(--azul);outline-offse
   .cabeca{grid-template-columns:1fr}
   .principios{grid-template-columns:1fr;gap:28px}
   .base .miolo{grid-template-columns:1fr}
+  .menu{gap:18px}
 }
-@media (max-width:420px){.miolo{padding:0 18px}}
+@media (max-width:420px){.menu a:not(:first-child){display:none}.miolo{padding:0 18px}}
