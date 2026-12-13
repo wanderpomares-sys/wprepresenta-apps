@@ -142,7 +142,7 @@ home_ld = ld({"@context": "https://schema.org", "@graph": [
      "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{U}/apps/{a['slug']}/", "name": a["name"]} for i, a in enumerate(lista)]},
 ]})
 
-home = head(f'{S["name"]}: aplicativos e jogos para celular', SHARE_DESC, "/", "/assets/compartilhar.jpg?v=2",
+home = head(f'{S["name"]}: aplicativos e jogos para celular', SHARE_DESC, "/", "/assets/compartilhar.jpg?v=3",
             "Ícones dos apps da WP Representa Apps", home_ld) + f'''
 <section class="abertura"><div class="miolo">
 <div>
@@ -207,7 +207,7 @@ for a in lista:
     open(f'apps/{a["slug"]}/index.html', "w", encoding="utf-8").write(pg)
 
 open("404.html", "w", encoding="utf-8").write(
-    head(f'Página não encontrada | {S["name"]}', "Página não encontrada.", "/404.html", "/assets/compartilhar.jpg?v=2", S["name"], noindex=True)
+    head(f'Página não encontrada | {S["name"]}', "Página não encontrada.", "/404.html", "/assets/compartilhar.jpg?v=3", S["name"], noindex=True)
     + '<section class="texto-legal miolo"><h1>Página não encontrada</h1><p>O endereço pode ter mudado. <a href="/">Veja todos os apps</a>.</p></section>' + foot())
 
 sm = "".join(f"<url><loc>{U}{p}</loc><lastmod>{HOJE}</lastmod><priority>{w}</priority></url>" for p, w in urls)
