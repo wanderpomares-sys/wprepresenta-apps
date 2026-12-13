@@ -115,7 +115,7 @@
    "slug": "smart-finance-family",
    "name": "Smart Finance Family",
    "tagline": "Gestão financeira da família, do extrato à análise.",
-   "description": "Importe seus extratos e deixe a análise inteligente mostrar para onde o dinheiro vai. Com backup criptografado.",
+   "description": "Importe seus extratos e deixe a análise inteligente mostrar para onde o dinheiro vai. Com backup criptografado. Grátis.",
    "url": "https://smartfinancefamily.com.br",
    "play": "",
    "status": "live",
@@ -125,11 +125,11 @@
     "controle financeiro familiar"
    ],
    "group": "financas",
-   "gratis": false,
+   "gratis": true,
    "icon": "/assets/icons/smart-finance-family.png",
    "capa": "/assets/capas/smart-finance-family.jpg",
    "seo_title": "Smart Finance Family: finanças da família",
-   "seo_desc": "Gestão financeira familiar: importe extratos e veja para onde o dinheiro vai, com análise inteligente e backup criptografado. 7 dias grátis, sem cartão."
+   "seo_desc": "Gestão financeira familiar: importe extratos e veja para onde o dinheiro vai, com análise inteligente e backup criptografado. Grátis, direto no celular."
   },
   {
    "slug": "imperio-das-maquinas",
