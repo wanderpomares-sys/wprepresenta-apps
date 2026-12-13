@@ -175,11 +175,11 @@
    "name": "Hoopix",
    "category": "Jogos",
    "color": "#d9e6d3",
-   "tagline": "Novidade a caminho",
-   "description": "Em breve.",
-   "url": "",
+   "tagline": "Tem uma novidade te esperando. Quer ver?",
+   "description": "Abra o Hoopix e descubra o que está por trás do nome.",
+   "url": "https://hoopix.com.br",
    "play": "",
-   "status": "soon",
+   "status": "live",
    "keywords": []
   }
  ]
