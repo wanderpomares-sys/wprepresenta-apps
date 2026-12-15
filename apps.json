@@ -157,7 +157,7 @@
    "tagline": "Combine gemas e restaure o Palácio de Cristal.",
    "description": "Mais de 300 fases, gema listrada, bomba e a gema arco-íris. Cada estrela ajuda a restaurar o palácio. Até onde você chega? Grátis.",
    "url": "https://gemmo.com.br",
-   "play": "",
+   "play": "https://play.google.com/store/apps/details?id=br.com.gemmocombo.twa",
    "status": "live",
    "keywords": [
     "jogo de combinar gemas",
@@ -261,10 +261,10 @@
  ],
  "home_order": [
   "baba-do-pet",
+  "gemmo",
   "quadrafc",
   "areia-scout",
   "volei-6",
-  "gemmo",
   "imperio-das-maquinas",
   "telegame-77",
   "hoopix",
