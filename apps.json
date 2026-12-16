@@ -33,23 +33,23 @@
   {
    "slug": "quadrafc",
    "name": "QuadraFC",
-   "tagline": "Sua pelada de futebol no telão.",
-   "description": "Futebol de quadra com sorteio de times, placar ao vivo na TV, quem ganha fica, rateio da quadra e do churrasco. Entre na quadra e descubra o resto. Grátis.",
+   "tagline": "Seu fut de quadra no telão.",
+   "description": "Fut de quadra e society com sorteio de times, placar ao vivo na TV, quem ganha fica, rateio da quadra e do churrasco. Entre na quadra e descubra o resto. Grátis.",
    "url": "https://quadrafc.com.br",
    "play": "",
    "status": "live",
    "keywords": [
-    "app de pelada",
+    "app de futebol society",
+    "fut de quadra",
     "sorteio de times",
-    "rateio da quadra",
-    "futebol de quadra"
+    "rateio da quadra"
    ],
    "group": "esporte",
    "gratis": true,
    "icon": "/assets/icons/quadrafc.png",
    "capa": "/assets/capas/quadrafc.jpg",
-   "seo_title": "QuadraFC: sua pelada de futebol no telão",
-   "seo_desc": "App de futebol de quadra: sorteio de times, placar ao vivo na TV, quem ganha fica, rateio da quadra e do churrasco, campeonatos e TV do bar. Grátis no celular."
+   "seo_title": "QuadraFC: seu fut de quadra e society no telão",
+   "seo_desc": "App de fut de quadra e society: sorteio de times, placar ao vivo na TV, quem ganha fica, rateio da quadra e do churrasco, campeonatos e TV do bar. Grátis."
   },
   {
    "slug": "areia-scout",
@@ -231,7 +231,7 @@
   {
    "id": "esporte",
    "name": "Esporte",
-   "intro": "Pelada, vôlei de areia e vôlei de quadra, com placar e estatística.",
+   "intro": "Fut de quadra, society, vôlei de areia e vôlei de quadra, com placar e estatística.",
    "tint": "#DCE7FA"
   },
   {

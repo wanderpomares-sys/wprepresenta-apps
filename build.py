@@ -13,7 +13,7 @@ HOJE = date.today().isoformat()
 POR_SLUG = {a["slug"]: a for a in A}
 VERSAO = HOJE.replace("-", "")
 
-SHARE_DESC = "Apps e jogos para o celular: pelada, vôlei de areia e de quadra, pets, finanças da família, condomínio e jogos. Baixe na Google Play ou use no navegador."
+SHARE_DESC = "Apps e jogos para o celular: fut de quadra, society, vôlei de areia e de quadra, pets, finanças da família, condomínio e jogos. Baixe na Google Play ou use no navegador."
 
 
 def ld(obj):
@@ -168,7 +168,7 @@ home = head(f'{S["name"]}: aplicativos e jogos para celular', SHARE_DESC, "/", "
 <div>
 <h1>{E(S["tagline"])}</h1>
 <p class="sub">{E(S["description"])}</p>
-<div class="acoes"><a class="botao" href="#apps">Ver os apps</a><span class="nota">{len(A)} apps, de pelada a finanças</span></div>
+<div class="acoes"><a class="botao" href="#apps">Ver os apps</a><span class="nota">{len(A)} apps, do fut de quadra às finanças</span></div>
 </div>
 <div class="celular" aria-label="Todos os apps"><div class="tela"><span class="hora" aria-hidden="true">9:41</span>{grade(ordem[4:])}<div class="doca">{grade(ordem[:4])}</div></div></div>
 </div></section>
