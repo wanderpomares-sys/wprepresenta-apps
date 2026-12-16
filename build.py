@@ -233,5 +233,5 @@ open("404.html", "w", encoding="utf-8").write(
 sm = "".join(f"<url><loc>{U}{p}</loc><lastmod>{HOJE}</lastmod><priority>{w}</priority></url>" for p, w in urls)
 sm += f"<url><loc>{U}/privacidade.html</loc><priority>0.3</priority></url>"
 open("sitemap.xml", "w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>\n')
-open("robots.txt", "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {U}/sitemap.xml\n")
+open("robots.txt", "w").write(f"User-agent: *\nAllow: /\nDisallow: /social/\n\nSitemap: {U}/sitemap.xml\n")
 print("ok:", len(urls), "páginas no sitemap")
