@@ -1,275 +1,275 @@
 {
- "site": {
-  "url": "https://www.wprepresenta-apps.com.br",
-  "name": "WP Representa Apps",
-  "email": "contato@wprepresenta-apps.com.br",
-  "tagline": "Aplicativos simples, úteis e que respeitam a sua privacidade.",
-  "description": "Desenvolvemos e publicamos apps para celular pensados para o dia a dia: jogos, esportes, finanças, pets e comunidade. Baixe na Google Play ou use direto no navegador.",
-  "company": "WP Representações Comerciais",
-  "cnpj": "55.388.395/0001-33",
-  "address": "Av. Itapeva, 636, sala 01, 16º andar, Bela Vista, São Paulo/SP, CEP 01332-000"
- },
- "apps": [
-  {
-   "slug": "baba-do-pet",
-   "name": "Babá do Pet",
-   "tagline": "Vacinas, ração, peso e gastos do seu pet. Tudo num lugar só.",
-   "description": "Já parou para pensar em quanto você gasta com o seu pet? Abra e veja.",
-   "url": "https://babadopet.com.br",
-   "play": "https://play.google.com/store/apps/details?id=br.com.babadopet.twa",
-   "status": "live",
-   "keywords": [
-    "app para pets",
-    "vacinas do pet",
-    "controle de gastos com pet"
-   ],
-   "group": "pets",
-   "gratis": false,
-   "icon": "/assets/icons/baba-do-pet.png",
-   "capa": "/assets/capas/baba-do-pet.jpg",
-   "seo_title": "Babá do Pet: vacinas, ração, peso e gastos do pet",
-   "seo_desc": "Vacinas, ração, peso, banho, remédio, passeio, consulta e gastos do seu pet num só lugar. Quanto você gasta com o seu pet? Abra o Babá do Pet e descubra."
+  "site": {
+    "url": "https://www.wprepresenta-apps.com.br",
+    "name": "WP Representa Apps",
+    "email": "contato@wprepresenta-apps.com.br",
+    "tagline": "Aplicativos simples, úteis e que respeitam a sua privacidade.",
+    "description": "Desenvolvemos e publicamos apps para celular pensados para o dia a dia: jogos, esportes, finanças, pets e comunidade. Baixe na Google Play ou use direto no navegador.",
+    "company": "WP Representações Comerciais",
+    "cnpj": "55.388.395/0001-33",
+    "address": "Av. Itapeva, 636, sala 01, 16º andar, Bela Vista, São Paulo/SP, CEP 01332-000"
   },
-  {
-   "slug": "quadrafc",
-   "name": "QuadraFC",
-   "tagline": "Seu fut de quadra no telão.",
-   "description": "Fut de quadra e society com sorteio de times, placar ao vivo na TV, quem ganha fica, rateio da quadra e do churrasco. Entre na quadra e descubra o resto. Grátis.",
-   "url": "https://quadrafc.com.br",
-   "play": "",
-   "status": "live",
-   "keywords": [
-    "app de futebol society",
-    "fut de quadra",
-    "sorteio de times",
-    "rateio da quadra"
-   ],
-   "group": "esporte",
-   "gratis": true,
-   "icon": "/assets/icons/quadrafc.png",
-   "capa": "/assets/capas/quadrafc.jpg?v=2",
-   "seo_title": "QuadraFC: seu fut de quadra e society no telão",
-   "seo_desc": "App de fut de quadra e society: sorteio de times, placar ao vivo na TV, quem ganha fica, rateio da quadra e do churrasco, campeonatos e TV do bar. Grátis."
-  },
-  {
-   "slug": "areia-scout",
-   "name": "Areia Scout",
-   "tagline": "Estatísticas de jogo e treino para a sua dupla de vôlei de areia.",
-   "description": "Placar na TV, torneios, eventos e caixa. Veja o que o seu jogo mostra quando alguém conta os pontos. Grátis.",
-   "url": "https://areiascout.com.br",
-   "play": "",
-   "status": "live",
-   "keywords": [
-    "scout vôlei de areia",
-    "estatísticas vôlei de praia",
-    "torneio de duplas"
-   ],
-   "group": "esporte",
-   "gratis": true,
-   "icon": "/assets/icons/areia-scout.png",
-   "capa": "/assets/capas/areia-scout.jpg",
-   "seo_title": "Areia Scout: scout de vôlei de areia",
-   "seo_desc": "Scout de vôlei de areia: estatísticas de jogo e treino, placar na TV, torneios, eventos e caixa para a sua dupla de vôlei de areia. Instale grátis no celular."
-  },
-  {
-   "slug": "volei-6",
-   "name": "Vôlei 6",
-   "tagline": "Scout de vôlei de quadra na palma da mão.",
-   "description": "Jogo ao vivo, estatísticas, agendas e comissão técnica. Abra e veja o que o seu time ainda não está enxergando.",
-   "url": "https://www.volei6.com.br",
-   "play": "",
-   "status": "live",
-   "keywords": [
-    "scout vôlei de quadra",
-    "estatísticas de vôlei",
-    "vôlei 6x6"
-   ],
-   "group": "esporte",
-   "gratis": false,
-   "icon": "/assets/icons/volei-6.png",
-   "capa": "/assets/capas/volei-6.jpg",
-   "seo_title": "Vôlei 6: scout de vôlei na palma da mão",
-   "seo_desc": "Scout de vôlei de quadra: jogo ao vivo com rodízio e líbero, estatísticas, agendas médica, de fisioterapia e de treino, comissão técnica e torcida. No celular."
-  },
-  {
-   "slug": "achados-de-condominios",
-   "name": "Achados de Condomínios",
-   "tagline": "Compre, venda, doe e encontre no seu condomínio.",
-   "description": "Tem coisa boa esperando nos vizinhos. Abra e descubra o que está à venda perto de você. Grátis.",
-   "url": "https://achadosdecondominios.com.br",
-   "play": "",
-   "status": "live",
-   "keywords": [
-    "classificados de condomínio",
-    "vender para vizinhos",
-    "doar no condomínio"
-   ],
-   "group": "condominio",
-   "gratis": true,
-   "icon": "/assets/icons/achados-de-condominios.png",
-   "capa": "/assets/capas/achados-de-condominios.jpg",
-   "seo_title": "Achados de Condomínios: compre, venda e doe",
-   "seo_desc": "Compre, venda, doe e encontre no seu condomínio e nos vizinhos: vendas, doações, vagas de garagem, serviços e muito mais. Grátis, direto no seu celular."
-  },
-  {
-   "slug": "smart-finance-family",
-   "name": "Smart Finance Family",
-   "tagline": "Gestão financeira da família, do extrato à análise.",
-   "description": "Importe seus extratos e deixe a análise inteligente mostrar para onde o dinheiro vai. Com backup criptografado. Grátis.",
-   "url": "https://smartfinancefamily.com.br",
-   "play": "",
-   "status": "live",
-   "keywords": [
-    "finanças da família",
-    "importar extrato",
-    "controle financeiro familiar"
-   ],
-   "group": "financas",
-   "gratis": true,
-   "icon": "/assets/icons/smart-finance-family.png",
-   "capa": "/assets/capas/smart-finance-family.jpg",
-   "seo_title": "Smart Finance Family: finanças da família",
-   "seo_desc": "Gestão financeira familiar: importe extratos e veja para onde o dinheiro vai, com análise inteligente e backup criptografado. Grátis, direto no celular."
-  },
-  {
-   "slug": "imperio-das-maquinas",
-   "name": "Império das Máquinas",
-   "tagline": "Risco não é sorte, é gestão.",
-   "description": "Pegue contratos, controle o risco e construa seu império de máquinas pesadas. Até onde você chega? Grátis.",
-   "url": "https://imperiodasmaquinaspesadas.com.br",
-   "play": "",
-   "status": "live",
-   "keywords": [
-    "simulador de máquinas pesadas",
-    "jogo de gestão",
-    "jogo de contratos"
-   ],
-   "group": "jogos",
-   "gratis": true,
-   "icon": "/assets/icons/imperio-das-maquinas.png",
-   "capa": "/assets/capas/imperio-das-maquinas.jpg",
-   "seo_title": "Império das Máquinas: simulador de máquinas pesadas",
-   "seo_desc": "Simulador de gestão de máquinas pesadas: pegue contratos, controle o risco e construa seu império. Risco não é sorte, é gestão. Jogue grátis no celular."
-  },
-  {
-   "slug": "gemmo",
-   "name": "Gemmo",
-   "tagline": "Combine gemas e restaure o Palácio de Cristal.",
-   "description": "Mais de 300 fases, gema listrada, bomba e a gema arco-íris. Cada estrela ajuda a restaurar o palácio. Até onde você chega? Grátis.",
-   "url": "https://gemmo.com.br",
-   "play": "https://play.google.com/store/apps/details?id=br.com.gemmocombo.twa",
-   "status": "live",
-   "keywords": [
-    "jogo de combinar gemas",
-    "jogo match 3",
-    "jogo de fases"
-   ],
-   "group": "jogos",
-   "gratis": true,
-   "icon": "/assets/icons/gemmo.png",
-   "capa": "/assets/capas/gemmo.jpg",
-   "seo_title": "Gemmo Combo: o jogo de combinar gemas",
-   "seo_desc": "Combine gemas com o Gemmo e restaure o Palácio de Cristal. Mais de 300 fases, gema listrada, bomba, gema arco-íris e presente diário. Grátis no celular."
-  },
-  {
-   "slug": "rio-em-chamas-3d",
-   "name": "Rio em Chamas 3D",
-   "tagline": "Pilote um caça sobre o rio e derrube as pontes.",
-   "description": "Em 3D, com visão de cabine e 10 fases.",
-   "url": "",
-   "play": "",
-   "testUrl": "https://wanderpomares-sys.github.io/Rio-De-Fogo-Game/",
-   "status": "soon",
-   "keywords": [],
-   "group": "jogos",
-   "gratis": false,
-   "icon": "/assets/icons/rio-em-chamas-3d.svg",
-   "capa": ""
-  },
-  {
-   "slug": "telegame-77",
-   "name": "Telegame 77",
-   "tagline": "A disputa que começou em 1977, agora em 3D.",
-   "description": "Paredão, Tênis, Futebol e Barreira. Qual deles vai te prender? Grátis e funciona sem internet.",
-   "url": "https://telegame77.com.br",
-   "play": "",
-   "status": "live",
-   "keywords": [
-    "jogo de raquete e bola",
-    "jogo retrô",
-    "jogo estilo pong"
-   ],
-   "group": "jogos",
-   "gratis": true,
-   "icon": "/assets/icons/telegame-77.png",
-   "capa": "/assets/capas/telegame-77.jpg",
-   "seo_title": "Telegame 77: o clássico de raquete e bola em 3D",
-   "seo_desc": "O clássico jogo de raquete e bola, agora em 3D no seu celular. Paredão, Tênis, Futebol e Barreira, campeonato, conquistas e ranking. Grátis, sem internet."
-  },
-  {
-   "slug": "hoopix",
-   "name": "Hoopix",
-   "tagline": "Do bairro à LMB.",
-   "description": "Comece na Liga de Bairro: treine, escale, cuide do cansaço e dos egos do elenco. Só o campeão sobe. Você chega à Copa dos Campeões Mundiais?",
-   "url": "https://hoopix.com.br",
-   "play": "",
-   "status": "live",
-   "keywords": [
-    "jogo de basquete",
-    "montar time de basquete",
-    "jogo de gestão de basquete"
-   ],
-   "group": "jogos",
-   "gratis": false,
-   "icon": "/assets/icons/hoopix.png",
-   "capa": "/assets/capas/hoopix.jpg",
-   "seo_title": "Hoopix: jogo de gestão de basquete, do bairro à LMB",
-   "seo_desc": "Jogo de gestão de basquete: monte seu time, treine, escale e suba da Liga de Bairro até a LMB para conquistar a Copa dos Campeões Mundiais. Você chega lá?"
-  }
- ],
- "groups": [
-  {
-   "id": "esporte",
-   "name": "Esporte",
-   "intro": "Fut de quadra, society, vôlei de areia e vôlei de quadra, com placar e estatística.",
-   "tint": "#DCE7FA"
-  },
-  {
-   "id": "jogos",
-   "name": "Jogos",
-   "intro": "Estratégia, gemas, raquete e bola, basquete e avião.",
-   "tint": "#FBE4D5"
-  },
-  {
-   "id": "pets",
-   "name": "Pets",
-   "intro": "Os cuidados com o seu pet, num lugar só.",
-   "tint": "#DDEFE2"
-  },
-  {
-   "id": "financas",
-   "name": "Finanças",
-   "intro": "O dinheiro da família, organizado.",
-   "tint": "#D6EEEA"
-  },
-  {
-   "id": "condominio",
-   "name": "Condomínio",
-   "intro": "Compra, venda e doação entre vizinhos.",
-   "tint": "#F6EAC6"
-  }
- ],
- "home_order": [
-  "baba-do-pet",
-  "gemmo",
-  "quadrafc",
-  "areia-scout",
-  "volei-6",
-  "imperio-das-maquinas",
-  "telegame-77",
-  "hoopix",
-  "smart-finance-family",
-  "achados-de-condominios",
-  "rio-em-chamas-3d"
- ]
+  "apps": [
+    {
+      "slug": "baba-do-pet",
+      "name": "Babá do Pet",
+      "tagline": "Vacinas, ração, peso e gastos do seu pet. Tudo num lugar só.",
+      "description": "Já parou para pensar em quanto você gasta com o seu pet? Abra e veja.",
+      "url": "https://babadopet.com.br",
+      "play": "https://play.google.com/store/apps/details?id=br.com.babadopet.twa",
+      "status": "live",
+      "keywords": [
+        "app para pets",
+        "vacinas do pet",
+        "controle de gastos com pet"
+      ],
+      "group": "pets",
+      "gratis": false,
+      "icon": "/assets/icons/baba-do-pet.png",
+      "capa": "/assets/capas/baba-do-pet.jpg",
+      "seo_title": "Babá do Pet: vacinas, ração, peso e gastos do pet",
+      "seo_desc": "Vacinas, ração, peso, banho, remédio, passeio, consulta e gastos do seu pet num só lugar. Quanto você gasta com o seu pet? Abra o Babá do Pet e descubra."
+    },
+    {
+      "slug": "quadrafc",
+      "name": "QuadraFC",
+      "tagline": "Seu fut de quadra no telão.",
+      "description": "Fut de quadra e society com sorteio de times, placar ao vivo na TV, quem ganha fica, rateio da quadra e do churrasco. Entre na quadra e descubra o resto. Grátis.",
+      "url": "https://quadrafc.com.br",
+      "play": "",
+      "status": "live",
+      "keywords": [
+        "app de futebol society",
+        "fut de quadra",
+        "sorteio de times",
+        "rateio da quadra"
+      ],
+      "group": "esporte",
+      "gratis": true,
+      "icon": "/assets/icons/quadrafc.png",
+      "capa": "/assets/capas/quadrafc.jpg?v=2",
+      "seo_title": "QuadraFC: seu fut de quadra e society no telão",
+      "seo_desc": "App de fut de quadra e society: sorteio de times, placar ao vivo na TV, quem ganha fica, rateio da quadra e do churrasco, campeonatos e TV do bar. Grátis."
+    },
+    {
+      "slug": "areia-scout",
+      "name": "Areia Scout",
+      "tagline": "Estatísticas de jogo e treino para a sua dupla de vôlei de areia.",
+      "description": "Placar na TV, torneios, eventos e caixa. Veja o que o seu jogo mostra quando alguém conta os pontos. Grátis.",
+      "url": "https://areiascout.com.br",
+      "play": "",
+      "status": "live",
+      "keywords": [
+        "scout vôlei de areia",
+        "estatísticas vôlei de praia",
+        "torneio de duplas"
+      ],
+      "group": "esporte",
+      "gratis": true,
+      "icon": "/assets/icons/areia-scout.png",
+      "capa": "/assets/capas/areia-scout.jpg",
+      "seo_title": "Areia Scout: scout de vôlei de areia",
+      "seo_desc": "Scout de vôlei de areia: estatísticas de jogo e treino, placar na TV, torneios, eventos e caixa para a sua dupla de vôlei de areia. Instale grátis no celular."
+    },
+    {
+      "slug": "volei-6",
+      "name": "Vôlei 6",
+      "tagline": "Scout de vôlei de quadra na palma da mão.",
+      "description": "Jogo ao vivo, estatísticas, agendas, comissão técnica e preparador físico. Abra e veja o que o seu time ainda não está enxergando.",
+      "url": "https://www.volei6.com.br",
+      "play": "",
+      "status": "live",
+      "keywords": [
+        "scout vôlei de quadra",
+        "estatísticas de vôlei",
+        "vôlei 6x6"
+      ],
+      "group": "esporte",
+      "gratis": false,
+      "icon": "/assets/icons/volei-6.png",
+      "capa": "/assets/capas/volei-6.jpg",
+      "seo_title": "Vôlei 6: scout de vôlei na palma da mão",
+      "seo_desc": "Scout de vôlei de quadra: jogo ao vivo com rodízio e líbero, estatísticas, agendas, comissão técnica e preparação física do atleta. No celular."
+    },
+    {
+      "slug": "achados-de-condominios",
+      "name": "Achados de Condomínios",
+      "tagline": "Compre, venda, doe e encontre no seu condomínio.",
+      "description": "Tem coisa boa esperando nos vizinhos. Abra e descubra o que está à venda perto de você. Grátis.",
+      "url": "https://achadosdecondominios.com.br",
+      "play": "",
+      "status": "live",
+      "keywords": [
+        "classificados de condomínio",
+        "vender para vizinhos",
+        "doar no condomínio"
+      ],
+      "group": "condominio",
+      "gratis": true,
+      "icon": "/assets/icons/achados-de-condominios.png",
+      "capa": "/assets/capas/achados-de-condominios.jpg",
+      "seo_title": "Achados de Condomínios: compre, venda e doe",
+      "seo_desc": "Compre, venda, doe e encontre no seu condomínio e nos vizinhos: vendas, doações, vagas de garagem, serviços e muito mais. Grátis, direto no seu celular."
+    },
+    {
+      "slug": "smart-finance-family",
+      "name": "Smart Finance Family",
+      "tagline": "Gestão financeira da família, do extrato à análise.",
+      "description": "Importe seus extratos e deixe a análise inteligente mostrar para onde o dinheiro vai. Com backup criptografado. Grátis.",
+      "url": "https://smartfinancefamily.com.br",
+      "play": "",
+      "status": "live",
+      "keywords": [
+        "finanças da família",
+        "importar extrato",
+        "controle financeiro familiar"
+      ],
+      "group": "financas",
+      "gratis": true,
+      "icon": "/assets/icons/smart-finance-family.png",
+      "capa": "/assets/capas/smart-finance-family.jpg",
+      "seo_title": "Smart Finance Family: finanças da família",
+      "seo_desc": "Gestão financeira familiar: importe extratos e veja para onde o dinheiro vai, com análise inteligente e backup criptografado. Grátis, direto no celular."
+    },
+    {
+      "slug": "imperio-das-maquinas",
+      "name": "Império das Máquinas",
+      "tagline": "Risco não é sorte, é gestão.",
+      "description": "Pegue contratos, controle o risco e construa seu império de máquinas pesadas. Até onde você chega? Grátis.",
+      "url": "https://imperiodasmaquinaspesadas.com.br",
+      "play": "",
+      "status": "live",
+      "keywords": [
+        "simulador de máquinas pesadas",
+        "jogo de gestão",
+        "jogo de contratos"
+      ],
+      "group": "jogos",
+      "gratis": true,
+      "icon": "/assets/icons/imperio-das-maquinas.png",
+      "capa": "/assets/capas/imperio-das-maquinas.jpg",
+      "seo_title": "Império das Máquinas: simulador de máquinas pesadas",
+      "seo_desc": "Simulador de gestão de máquinas pesadas: pegue contratos, controle o risco e construa seu império. Risco não é sorte, é gestão. Jogue grátis no celular."
+    },
+    {
+      "slug": "gemmo",
+      "name": "Gemmo",
+      "tagline": "Combine gemas e restaure o Palácio de Cristal.",
+      "description": "Mais de 300 fases, gema listrada, bomba e a gema arco-íris. Cada estrela ajuda a restaurar o palácio. Até onde você chega? Grátis.",
+      "url": "https://www.gemmo.com.br",
+      "play": "https://play.google.com/store/apps/details?id=br.com.gemmocombo.twa",
+      "status": "live",
+      "keywords": [
+        "jogo de combinar gemas",
+        "jogo match 3",
+        "jogo de fases"
+      ],
+      "group": "jogos",
+      "gratis": true,
+      "icon": "/assets/icons/gemmo.png",
+      "capa": "/assets/capas/gemmo.jpg",
+      "seo_title": "Gemmo Combo: o jogo de combinar gemas",
+      "seo_desc": "Combine gemas com o Gemmo e restaure o Palácio de Cristal. Mais de 300 fases, gema listrada, bomba, gema arco-íris e presente diário. Grátis no celular."
+    },
+    {
+      "slug": "rio-em-chamas-3d",
+      "name": "Rio em Chamas 3D",
+      "tagline": "Pilote um caça sobre o rio e derrube as pontes.",
+      "description": "Em 3D, com visão de cabine e 25 fases, do vale ao vulcão em erupção.",
+      "url": "",
+      "play": "",
+      "testUrl": "https://wanderpomares-sys.github.io/Rio-De-Fogo-Game/",
+      "status": "soon",
+      "keywords": [],
+      "group": "jogos",
+      "gratis": false,
+      "icon": "/assets/icons/rio-em-chamas-3d.svg",
+      "capa": ""
+    },
+    {
+      "slug": "telegame-77",
+      "name": "Telegame 77",
+      "tagline": "A disputa que começou em 1977, agora em 3D.",
+      "description": "Paredão, Tênis, Futebol e Barreira. Qual deles vai te prender? Grátis e funciona sem internet.",
+      "url": "https://telegame77.com.br",
+      "play": "",
+      "status": "live",
+      "keywords": [
+        "jogo de raquete e bola",
+        "jogo retrô",
+        "jogo estilo pong"
+      ],
+      "group": "jogos",
+      "gratis": true,
+      "icon": "/assets/icons/telegame-77.png",
+      "capa": "/assets/capas/telegame-77.jpg",
+      "seo_title": "Telegame 77: o clássico de raquete e bola em 3D",
+      "seo_desc": "O clássico jogo de raquete e bola, agora em 3D no seu celular. Paredão, Tênis, Futebol e Barreira, campeonato, conquistas e ranking. Grátis, sem internet."
+    },
+    {
+      "slug": "hoopix",
+      "name": "Hoopix",
+      "tagline": "Do bairro à LMB.",
+      "description": "Comece na Liga de Bairro: treine, escale, cuide do cansaço e dos egos do elenco. Só o campeão sobe. Você chega à Copa dos Campeões Mundiais?",
+      "url": "https://hoopix.com.br",
+      "play": "",
+      "status": "live",
+      "keywords": [
+        "jogo de basquete",
+        "montar time de basquete",
+        "jogo de gestão de basquete"
+      ],
+      "group": "jogos",
+      "gratis": false,
+      "icon": "/assets/icons/hoopix.png",
+      "capa": "/assets/capas/hoopix.jpg",
+      "seo_title": "Hoopix: jogo de gestão de basquete, do bairro à LMB",
+      "seo_desc": "Jogo de gestão de basquete: monte seu time, treine, escale e suba da Liga de Bairro até a LMB para conquistar a Copa dos Campeões Mundiais. Você chega lá?"
+    }
+  ],
+  "groups": [
+    {
+      "id": "esporte",
+      "name": "Esporte",
+      "intro": "Fut de quadra, society, vôlei de areia e vôlei de quadra, com placar e estatística.",
+      "tint": "#DCE7FA"
+    },
+    {
+      "id": "jogos",
+      "name": "Jogos",
+      "intro": "Estratégia, gemas, raquete e bola, basquete e avião.",
+      "tint": "#FBE4D5"
+    },
+    {
+      "id": "pets",
+      "name": "Pets",
+      "intro": "Os cuidados com o seu pet, num lugar só.",
+      "tint": "#DDEFE2"
+    },
+    {
+      "id": "financas",
+      "name": "Finanças",
+      "intro": "O dinheiro da família, organizado.",
+      "tint": "#D6EEEA"
+    },
+    {
+      "id": "condominio",
+      "name": "Condomínio",
+      "intro": "Compra, venda e doação entre vizinhos.",
+      "tint": "#F6EAC6"
+    }
+  ],
+  "home_order": [
+    "baba-do-pet",
+    "gemmo",
+    "quadrafc",
+    "areia-scout",
+    "volei-6",
+    "imperio-das-maquinas",
+    "telegame-77",
+    "hoopix",
+    "smart-finance-family",
+    "achados-de-condominios",
+    "rio-em-chamas-3d"
+  ]
 }
