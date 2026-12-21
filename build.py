@@ -13,7 +13,7 @@ HOJE = date.today().isoformat()
 POR_SLUG = {a["slug"]: a for a in A}
 VERSAO = HOJE.replace("-", "")
 
-SHARE_DESC = "Apps e jogos para o celular: fut de quadra, society, vôlei de areia e de quadra, pets, finanças da família, condomínio e jogos. Baixe na Google Play ou use no navegador."
+SHARE_DESC = "Apps e jogos para o celular: fut de quadra, society, basquete, vôlei de areia e de quadra, pets, finanças da família, condomínio e jogos. Baixe na Google Play ou use no navegador."
 
 
 def ld(obj):
@@ -85,14 +85,33 @@ def destino(a):
     return a.get("play") or a.get("url") or a.get("testUrl")
 
 
+PLAY_SVG = ('<svg class="play-tri" viewBox="0 0 24 26" width="22" height="24" aria-hidden="true">'
+            '<path d="M2 1.5 14.2 13 2 24.5c-.6-.3-1-.9-1-1.7V3.2c0-.8.4-1.4 1-1.7Z" fill="#34D399"/>'
+            '<path d="M18.3 9.1 14.2 13 2 1.5c.5-.3 1.2-.3 1.8 0l14.5 7.6Z" fill="#60A5FA"/>'
+            '<path d="M18.3 16.9 3.8 24.5c-.6.3-1.3.3-1.8 0L14.2 13l4.1 3.9Z" fill="#F87171"/>'
+            '<path d="m18.3 9.1 3.8 2c1.4.7 1.4 1.1 0 1.8l-3.8 2.1-4.1-2 4.1-3.9Z" fill="#FBBF24"/></svg>')
+
+
+def botao_play(a):
+    return (f'<a class="botao-play" href="{E(a["play"])}" rel="noopener" aria-label="Baixar o {E(a["name"])} na Google Play">'
+            f'{PLAY_SVG}<span><small>Baixar na</small>Google Play</span></a>')
+
+
 def botao(a):
+    """App na loja: botão da Google Play e, ao lado, o link para usar no navegador."""
+    if a.get("play"):
+        web = f'<a class="link-web" href="{E(a["url"])}" rel="noopener">Usar no navegador</a>' if a.get("url") else ""
+        return botao_play(a) + web
     return f'<a class="botao" href="{E(destino(a))}" rel="noopener"><img src="{a["icon"]}" alt="" width="24" height="24">{E(a["name"])}</a>'
+
+
+def aviso_play(a):
+    """Aviso visível de que o app já está publicado na Google Play."""
+    return '<span class="aviso-play"><i aria-hidden="true"></i>Já na Google Play</span>' if a.get("play") else ""
 
 
 def selos(a):
     s = []
-    if a.get("play"):
-        s.append('<span class="selo">Na Google Play</span>')
     if a["status"] == "soon":
         s.append('<span class="selo">Versão de teste</span>')
     return "".join(s)
@@ -118,7 +137,8 @@ def lista_rapida(apps):
     linhas = []
     for a in apps:
         if pagina_app(a):
-            href, extra = f'/apps/{a["slug"]}/', ''
+            href = f'/apps/{a["slug"]}/'
+            extra = '<span class="lr-tag lr-play">Google Play</span>' if a.get("play") else ''
         else:
             href, extra = destino(a), '<span class="lr-tag">Em breve</span>'
         linhas.append(f'<li><a href="{E(href)}"><img src="{a["icon"]}" alt="" width="44" height="44" loading="lazy">'
@@ -142,8 +162,8 @@ for gid, g in G.items():
         titulo = f'<a href="{link_app(a)}">{E(a["name"])}</a>' if pagina_app(a) else E(a["name"])
         capa = (f'<div class="capa"><img src="{a["capa"]}" alt="{E(a["name"])}: {E(a["tagline"])}" width="1200" height="630" loading="lazy"></div>'
                 if a.get("capa") else f'<div class="capa capa-vazia"><img src="{a["icon"]}" alt="" width="120" height="120" loading="lazy"></div>')
-        fs.append(f'''<article class="ficha" id="{a["slug"]}" style="--tint:{g["tint"]}">
-<div class="info"><img class="icone" src="{a["icon"]}" alt="Ícone do {E(a["name"])}" width="72" height="72" loading="lazy">
+        fs.append(f'''<article class="ficha{' na-loja' if a.get('play') else ''}" id="{a["slug"]}" style="--tint:{g["tint"]}">
+<div class="info">{aviso_play(a)}<img class="icone" src="{a["icon"]}" alt="Ícone do {E(a["name"])}" width="72" height="72" loading="lazy">
 <h3>{titulo}</h3><p class="frase">{E(a["tagline"])}</p><p class="desc">{E(a["description"])}</p>
 <div class="rodape">{botao(a)}{selos(a)}</div></div>{capa}</article>''')
     fichas_html.append(f'''<section class="grupo" aria-labelledby="g-{gid}"><div class="miolo">
@@ -151,6 +171,14 @@ for gid, g in G.items():
 <div class="fichas">{"".join(fs)}</div></div></section>''')
 
 lista = [a for a in ordem if pagina_app(a)]
+na_loja = [a for a in ordem if a.get("play")]
+faixa_play = ""
+if na_loja:
+    itens = "".join(f'<li><a href="{E(a["play"])}" rel="noopener"><img src="{a["icon"]}" alt="" width="56" height="56" loading="lazy">'
+                    f'<span>{E(a["name"])}</span></a></li>' for a in na_loja)
+    faixa_play = f'''<section class="faixa-play" aria-labelledby="t-play"><div class="miolo"><div class="fp-caixa">
+<div class="fp-txt">{PLAY_SVG}<div><h2 id="t-play">Já na Google Play</h2><p>{len(na_loja)} apps publicados na loja oficial. Toque e instale no seu Android.</p></div></div>
+<ul class="fp-lista">{itens}</ul></div></div></section>'''
 home_ld = ld({"@context": "https://schema.org", "@graph": [
     {"@type": "Organization", "@id": f"{U}/#empresa", "name": S["name"], "legalName": S["company"], "url": U + "/",
      "logo": f"{U}/assets/icon-512.png", "email": S["email"], "taxID": S["cnpj"],
@@ -172,6 +200,7 @@ home = head(f'{S["name"]}: aplicativos e jogos para celular', SHARE_DESC, "/", "
 </div>
 <div class="celular" aria-label="Todos os apps"><div class="tela"><span class="hora" aria-hidden="true">9:41</span>{grade(ordem[4:])}<div class="doca">{grade(ordem[:4])}</div></div></div>
 </div></section>
+{faixa_play}
 <div id="apps">{"".join(fichas_html)}</div>
 <section class="empresa" id="empresa"><div class="miolo">
 <h2>Sobre a empresa</h2>
@@ -213,7 +242,7 @@ for a in lista:
 <section class="app-topo" style="background:linear-gradient(180deg,{g["tint"]} 0,{g["tint"]} 62%,var(--nevoa) 100%)"><div class="miolo">
 <p class="trilha"><a href="/">Início</a> / <a href="/#g-{a["group"]}">{E(g["name"])}</a> / {E(a["name"])}</p>
 <div class="app-cab"><div>
-<img class="icone" src="{a["icon"]}" alt="Ícone do {E(a["name"])}" width="104" height="104">
+{aviso_play(a)}<img class="icone" src="{a["icon"]}" alt="Ícone do {E(a["name"])}" width="104" height="104">
 <h1>{E(a["name"])}</h1>
 <p class="frase">{E(a["tagline"])}</p>
 <p class="desc">{E(a["description"])}</p>

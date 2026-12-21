@@ -36,7 +36,7 @@
       "tagline": "Seu fut de quadra no telão.",
       "description": "Fut de quadra e society com sorteio de times, placar ao vivo na TV, quem ganha fica, rateio da quadra e do churrasco. Entre na quadra e descubra o resto. Grátis.",
       "url": "https://quadrafc.com.br",
-      "play": "",
+      "play": "https://play.google.com/store/apps/details?id=br.com.quadrafc.app",
       "status": "live",
       "keywords": [
         "app de futebol society",
@@ -77,7 +77,7 @@
       "tagline": "Scout de vôlei de quadra na palma da mão.",
       "description": "Jogo ao vivo, estatísticas, agendas, comissão técnica e preparador físico. Abra e veja o que o seu time ainda não está enxergando.",
       "url": "https://www.volei6.com.br",
-      "play": "",
+      "play": "https://play.google.com/store/apps/details?id=br.com.volei6.www.app",
       "status": "live",
       "keywords": [
         "scout vôlei de quadra",
@@ -92,12 +92,32 @@
       "seo_desc": "Scout de vôlei de quadra: jogo ao vivo com rodízio e líbero, estatísticas, agendas, comissão técnica e preparação física do atleta. No celular."
     },
     {
+      "slug": "basket3",
+      "name": "Basket3",
+      "tagline": "O racha de basquete organizado, do 3x3 ao 5x5.",
+      "description": "Lista de presença, sorteio de times equilibrados, placar com quem ganha fica, ranking da temporada e rateio da quadra com Pix. Monte o racha e chame a galera. Grátis.",
+      "url": "https://www.basket3.com.br",
+      "play": "https://play.google.com/store/apps/details?id=br.com.basket3.www.app",
+      "status": "live",
+      "keywords": [
+        "racha de basquete",
+        "sorteio de times de basquete",
+        "placar de basquete 3x3"
+      ],
+      "group": "esporte",
+      "gratis": true,
+      "icon": "/assets/icons/basket3.png",
+      "capa": "/assets/capas/basket3.jpg",
+      "seo_title": "Basket3: racha de basquete 3x3 e 5x5",
+      "seo_desc": "App de racha de basquete 3x3 e 5x5: lista de presença, sorteio de times equilibrados, placar ao vivo, ranking e rateio da quadra com Pix. Grátis na Google Play."
+    },
+    {
       "slug": "achados-de-condominios",
       "name": "Achados de Condomínios",
       "tagline": "Compre, venda, doe e encontre no seu condomínio.",
       "description": "Tem coisa boa esperando nos vizinhos. Abra e descubra o que está à venda perto de você. Grátis.",
       "url": "https://achadosdecondominios.com.br",
-      "play": "",
+      "play": "https://play.google.com/store/apps/details?id=br.com.achadosdecondominios.app",
       "status": "live",
       "keywords": [
         "classificados de condomínio",
@@ -231,7 +251,7 @@
     {
       "id": "esporte",
       "name": "Esporte",
-      "intro": "Fut de quadra, society, vôlei de areia e vôlei de quadra, com placar e estatística.",
+      "intro": "Fut de quadra, society, basquete, vôlei de areia e vôlei de quadra, com placar e estatística.",
       "tint": "#DCE7FA"
     },
     {
@@ -263,6 +283,7 @@
     "baba-do-pet",
     "gemmo",
     "quadrafc",
+    "basket3",
     "areia-scout",
     "volei-6",
     "imperio-das-maquinas",

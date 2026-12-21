@@ -144,3 +144,33 @@ a:focus-visible,.botao:focus-visible{outline:3px solid var(--azul);outline-offse
   .menu{gap:18px}
 }
 @media (max-width:420px){.menu a:not(:first-child){display:none}.miolo{padding:0 18px}}
+
+/* Google Play: aviso, botão e faixa */
+.aviso-play{display:inline-flex;align-items:center;gap:8px;margin:0 0 16px;padding:7px 14px 7px 10px;border-radius:999px;background:#E7F8EF;color:#0B6B3A;font:700 14px/1 var(--texto);letter-spacing:.01em;box-shadow:inset 0 0 0 1.5px #9FE0BD}
+.aviso-play i{width:18px;height:18px;border-radius:50%;background:#16A34A;position:relative;flex:none}
+.aviso-play i::after{content:"";position:absolute;left:6px;top:3.5px;width:5px;height:9px;border:solid #fff;border-width:0 2.2px 2.2px 0;transform:rotate(45deg)}
+.app-cab .aviso-play{display:flex;width:max-content;margin-bottom:20px}
+.botao-play{display:inline-flex;align-items:center;gap:12px;min-height:54px;padding:0 22px 0 16px;border-radius:14px;background:#0F1720;color:#fff;text-decoration:none;box-shadow:0 10px 22px -12px rgba(15,23,32,.7);transition:transform .15s,box-shadow .15s}
+.botao-play:hover{transform:translateY(-1px);box-shadow:0 14px 26px -12px rgba(15,23,32,.75)}
+.botao-play:focus-visible{outline:3px solid var(--azul);outline-offset:3px}
+.botao-play span{display:flex;flex-direction:column;font:700 18px/1.05 var(--texto);letter-spacing:-.01em}
+.botao-play small{font:600 11px/1.2 var(--texto);letter-spacing:.06em;text-transform:uppercase;opacity:.82}
+.play-tri{flex:none}
+.link-web{font-weight:700;font-size:15px;color:var(--tinta);text-decoration:none;padding:10px 4px;border-bottom:2px solid currentColor;line-height:1}
+.link-web:hover{color:var(--azul)}
+.lr-play{color:#0B6B3A;background:#E7F8EF}
+.ficha.na-loja{box-shadow:inset 0 0 0 2px rgba(22,163,74,.22)}
+.faixa-play{padding:0 0 48px;scroll-margin-top:90px}
+.fp-caixa{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:28px;align-items:center;background:#0F1720;color:#fff;border-radius:var(--raio-g);padding:28px 32px;background-image:radial-gradient(120% 140% at 0% 0%,rgba(52,211,153,.18),transparent 55%),radial-gradient(120% 140% at 100% 100%,rgba(96,165,250,.18),transparent 55%)}
+.fp-txt{display:flex;gap:16px;align-items:flex-start}
+.fp-txt .play-tri{width:34px;height:37px;margin-top:4px}
+.fp-txt h2{font:800 clamp(26px,3vw,34px)/1.05 var(--display);letter-spacing:-.02em;margin:0 0 8px}
+.fp-txt p{margin:0;color:rgba(255,255,255,.78);font-size:16px;max-width:34ch}
+.fp-lista{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:14px}
+.fp-lista a{display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;color:#fff;font:600 13px/1.2 var(--texto);text-align:center;padding:10px 4px;border-radius:16px;transition:background .15s}
+.fp-lista a:hover{background:rgba(255,255,255,.08)}
+.fp-lista img{width:56px;height:56px;border-radius:22%;box-shadow:0 8px 18px -8px rgba(0,0,0,.7)}
+@media (max-width:860px){
+  .fp-caixa{grid-template-columns:1fr;padding:24px 20px}
+  .fp-lista{grid-template-columns:repeat(3,1fr)}
+}
