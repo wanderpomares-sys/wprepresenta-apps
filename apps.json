@@ -92,6 +92,27 @@
       "seo_desc": "Scout de vôlei de quadra: jogo ao vivo com rodízio e líbero, estatísticas, agendas, comissão técnica e preparação física do atleta. No celular."
     },
     {
+      "slug": "bt-scout",
+      "name": "BT Scout",
+      "tagline": "Placar, scout e turma do dia na arena de areia.",
+      "description": "Beach tennis na arena: placar oficial, scout por fundamento, turma, campeonatos, galeria e telão. Organize a galera e veja seu jogo. Grátis.",
+      "url": "https://wanderpomares-sys.github.io/BTScout-/",
+      "play": "",
+      "status": "live",
+      "keywords": [
+        "beach tennis",
+        "scout beach tennis",
+        "placar beach tennis",
+        "campeonato beach tennis"
+      ],
+      "group": "esporte",
+      "gratis": true,
+      "icon": "/assets/icons/bt-scout.png",
+      "capa": "/assets/capas/bt-scout.jpg",
+      "seo_title": "BT Scout: placar e scout de beach tennis",
+      "seo_desc": "App de beach tennis para arena de areia: placar oficial, scout por fundamento, turma do dia, campeonatos, galeria de fotos e placar no telão. Grátis."
+    },
+    {
       "slug": "basket3",
       "name": "Basket3",
       "tagline": "O racha de basquete organizado, do 3x3 ao 5x5.",
@@ -110,6 +131,26 @@
       "capa": "/assets/capas/basket3.jpg",
       "seo_title": "Basket3: racha de basquete 3x3 e 5x5",
       "seo_desc": "App de racha de basquete 3x3 e 5x5: lista de presença, sorteio de times equilibrados, placar ao vivo, ranking e rateio da quadra com Pix. Grátis na Google Play."
+    },
+    {
+      "slug": "basket5",
+      "name": "Basket5",
+      "tagline": "Scout 5x5 do técnico, lance a lance.",
+      "description": "Jogo ao vivo com mapa de arremessos, faltas, substituições, boxscore e placar grande na TV. Veja o jogo pelos números. Grátis.",
+      "url": "https://wanderpomares-sys.github.io/Basket5/",
+      "play": "",
+      "status": "live",
+      "keywords": [
+        "scout basquete 5x5",
+        "estatísticas basquete",
+        "boxscore basquete"
+      ],
+      "group": "esporte",
+      "gratis": true,
+      "icon": "/assets/icons/basket5.png",
+      "capa": "/assets/capas/basket5.jpg",
+      "seo_title": "Basket5: scout de basquete 5x5 do técnico",
+      "seo_desc": "Scout de basquete 5x5: jogo ao vivo, mapa de arremessos, faltas, substituições, boxscore, temporada e placar na TV. Grátis no navegador."
     },
     {
       "slug": "achados-de-condominios",
@@ -188,7 +229,7 @@
       "gratis": true,
       "icon": "/assets/icons/gemmo.png",
       "capa": "/assets/capas/gemmo.jpg",
-      "seo_title": "Gemmo Combo: o jogo de combinar gemas",
+      "seo_title": "Gemmo: o jogo de combinar gemas",
       "seo_desc": "Combine gemas com o Gemmo e restaure o Palácio de Cristal. Mais de 300 fases, gema listrada, bomba, gema arco-íris e presente diário. Grátis no celular."
     },
     {
@@ -251,7 +292,7 @@
     {
       "id": "esporte",
       "name": "Esporte",
-      "intro": "Fut de quadra, society, basquete, vôlei de areia e vôlei de quadra, com placar e estatística.",
+      "intro": "Fut de quadra, society, basquete, vôlei de areia, vôlei de quadra e beach tennis, com placar e estatística.",
       "tint": "#DCE7FA"
     },
     {
@@ -284,8 +325,10 @@
     "gemmo",
     "quadrafc",
     "basket3",
+    "basket5",
     "areia-scout",
     "volei-6",
+    "bt-scout",
     "imperio-das-maquinas",
     "telegame-77",
     "hoopix",
