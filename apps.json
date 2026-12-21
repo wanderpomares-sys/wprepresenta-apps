@@ -107,8 +107,8 @@
       ],
       "group": "esporte",
       "gratis": true,
-      "icon": "/assets/icons/bt-scout.png",
-      "capa": "/assets/capas/bt-scout.jpg",
+      "icon": "/assets/icons/bt-scout.svg",
+      "capa": "/assets/capas/bt-scout.svg",
       "seo_title": "BT Scout: placar e scout de beach tennis",
       "seo_desc": "App de beach tennis para arena de areia: placar oficial, scout por fundamento, turma do dia, campeonatos, galeria de fotos e placar no telão. Grátis."
     },
@@ -147,8 +147,8 @@
       ],
       "group": "esporte",
       "gratis": true,
-      "icon": "/assets/icons/basket5.png",
-      "capa": "/assets/capas/basket5.jpg",
+      "icon": "/assets/icons/basket5.svg",
+      "capa": "/assets/capas/basket5.svg",
       "seo_title": "Basket5: scout de basquete 5x5 do técnico",
       "seo_desc": "Scout de basquete 5x5: jogo ao vivo, mapa de arremessos, faltas, substituições, boxscore, temporada e placar na TV. Grátis no navegador."
     },

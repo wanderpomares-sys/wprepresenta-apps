@@ -21,6 +21,10 @@ def ld(obj):
 
 
 def head(title, desc, path, image, image_alt, extra="", noindex=False, img_w=1200, img_h=630):
+    # Rede social nao aceita SVG como previa: og/twitter apontam para o .jpg
+    # (a capa .svg do site embute o mesmo JPG; quando o binario subir, a previa funciona).
+    if image.endswith('.svg'):
+        image = image[:-4] + '.jpg'
     robots = '<meta name="robots" content="noindex">' if noindex else '<meta name="robots" content="index,follow,max-image-preview:large">'
     return f'''<!doctype html>
 <html lang="pt-BR">
