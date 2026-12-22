@@ -66,8 +66,8 @@
       ],
       "group": "esporte",
       "gratis": true,
-      "icon": "/assets/icons/areia-scout.svg",
-      "capa": "/assets/capas/areia-scout.svg",
+      "icon": "/assets/icons/areia-scout.svg?v=3",
+      "capa": "/assets/capas/areia-scout.svg?v=3",
       "seo_title": "Areia Scout: scout de vôlei de areia",
       "seo_desc": "Scout de vôlei de areia: estatísticas de jogo e treino, placar na TV, torneios, eventos e caixa para a sua dupla de vôlei de areia. Instale grátis no celular."
     },
