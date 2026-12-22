@@ -174,3 +174,9 @@ a:focus-visible,.botao:focus-visible{outline:3px solid var(--azul);outline-offse
   .fp-caixa{grid-template-columns:1fr;padding:24px 20px}
   .fp-lista{grid-template-columns:repeat(3,1fr)}
 }
+
+/* iPhone: orientação destacada logo abaixo do botão da Google Play */
+.iphone-instale{margin:18px 0 0;padding:14px 16px;background:#0F2A5C;color:#fff;border-radius:14px;font:700 19px/1.45 var(--texto);box-shadow:0 10px 22px -12px rgba(15,42,92,.75)}
+.iphone-instale a{color:#FFD94D;font-weight:800;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.app-cab .iphone-instale{max-width:520px}
+@media (max-width:640px){.iphone-instale{font-size:18px;padding:13px 14px}}

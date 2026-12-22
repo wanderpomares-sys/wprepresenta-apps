@@ -109,6 +109,14 @@ def botao(a):
     return f'<a class="botao" href="{E(destino(a))}" rel="noopener"><img src="{a["icon"]}" alt="" width="24" height="24">{E(a["name"])}</a>'
 
 
+def iphone_instale(a):
+    """Orientação destacada para iPhone, logo abaixo do botão da Google Play."""
+    if not (a.get("play") and a.get("url")):
+        return ""
+    return (f'<p class="iphone-instale">Para iPhones, instale através do endereço: '
+            f'<a href="{E(a["url"])}" rel="noopener">{E(a["url"])}</a></p>')
+
+
 def aviso_play(a):
     """Aviso visível de que o app já está publicado na Google Play."""
     return '<span class="aviso-play"><i aria-hidden="true"></i>Já na Google Play</span>' if a.get("play") else ""
@@ -169,7 +177,7 @@ for gid, g in G.items():
         fs.append(f'''<article class="ficha{' na-loja' if a.get('play') else ''}" id="{a["slug"]}" style="--tint:{g["tint"]}">
 <div class="info">{aviso_play(a)}<img class="icone" src="{a["icon"]}" alt="Ícone do {E(a["name"])}" width="72" height="72" loading="lazy">
 <h3>{titulo}</h3><p class="frase">{E(a["tagline"])}</p><p class="desc">{E(a["description"])}</p>
-<div class="rodape">{botao(a)}{selos(a)}</div></div>{capa}</article>''')
+<div class="rodape">{botao(a)}{selos(a)}</div>{iphone_instale(a)}</div>{capa}</article>''')
     fichas_html.append(f'''<section class="grupo" aria-labelledby="g-{gid}"><div class="miolo">
 <div class="cabeca"><h2 id="g-{gid}">{E(g["name"])}</h2><p>{E(g["intro"])}</p></div>
 <div class="fichas">{"".join(fs)}</div></div></section>''')
@@ -250,7 +258,7 @@ for a in lista:
 <h1>{E(a["name"])}</h1>
 <p class="frase">{E(a["tagline"])}</p>
 <p class="desc">{E(a["description"])}</p>
-<div class="acoes">{botao(a)}{selos(a)}</div>
+<div class="acoes">{botao(a)}{selos(a)}</div>{iphone_instale(a)}
 </div>
 <div class="app-capa"><img src="{a["capa"]}" alt="{E(a["name"])}: {E(a["tagline"])}" width="1200" height="630"></div>
 </div></div></section>
