@@ -1,5 +1,5 @@
 // Service worker simples: sempre busca a versão nova; sem internet, usa a última cópia salva.
-const CACHE = 'wpa-v5-imagens-svg';
+const CACHE = 'wpa-v6-imagens-areia-bt';
 self.addEventListener('install', (e) => self.skipWaiting());
 self.addEventListener('activate', (e) => e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', (e) => {
