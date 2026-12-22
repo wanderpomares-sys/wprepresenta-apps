@@ -1,5 +1,5 @@
 // Service worker simples: sempre busca a versão nova; sem internet, usa a última cópia salva.
-const CACHE = 'wpa-v7-logo-areia';
+const CACHE = 'wpa-v8-areia-google-play';
 self.addEventListener('install', (e) => self.skipWaiting());
 self.addEventListener('activate', (e) => e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', (e) => {
