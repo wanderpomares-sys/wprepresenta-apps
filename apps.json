@@ -26,7 +26,7 @@
       "group": "pets",
       "gratis": false,
       "icon": "/assets/icons/baba-do-pet.png",
-      "capa": "/assets/capas/baba-do-pet.jpg",
+      "capa": "/assets/capas/baba-do-pet.svg?v=29",
       "seo_title": "Babá do Pet: vacinas, ração, peso e gastos do pet",
       "seo_desc": "Vacinas, ração, peso, banho, remédio, passeio, consulta e gastos do seu pet num só lugar. Quanto você gasta com o seu pet? Abra o Babá do Pet e descubra."
     },
@@ -47,7 +47,7 @@
       "group": "esporte",
       "gratis": true,
       "icon": "/assets/icons/quadrafc.png",
-      "capa": "/assets/capas/quadrafc.jpg?v=2",
+      "capa": "/assets/capas/quadrafc.svg?v=29",
       "seo_title": "QuadraFC: seu fut de quadra e society no telão",
       "seo_desc": "App de fut de quadra e society: sorteio de times, placar ao vivo na TV, quem ganha fica, rateio da quadra e do churrasco, campeonatos e TV do bar. Grátis."
     },
@@ -67,7 +67,7 @@
       "group": "esporte",
       "gratis": true,
       "icon": "/assets/icons/areia-scout.svg?v=3",
-      "capa": "/assets/capas/areia-scout.svg?v=3",
+      "capa": "/assets/capas/areia-scout.svg?v=29",
       "seo_title": "Areia Scout: scout de vôlei de areia",
       "seo_desc": "Scout de vôlei de areia: estatísticas de jogo e treino, placar na TV, torneios, eventos e caixa para a sua dupla de vôlei de areia. Instale grátis no celular."
     },
@@ -87,7 +87,7 @@
       "group": "esporte",
       "gratis": false,
       "icon": "/assets/icons/volei-6.png",
-      "capa": "/assets/capas/volei-6.jpg",
+      "capa": "/assets/capas/volei-6.svg?v=29",
       "seo_title": "Vôlei 6: scout de vôlei na palma da mão",
       "seo_desc": "Scout de vôlei de quadra: jogo ao vivo com rodízio e líbero, estatísticas, agendas, comissão técnica e preparação física do atleta. No celular."
     },
@@ -108,7 +108,7 @@
       "group": "esporte",
       "gratis": true,
       "icon": "/assets/icons/bt-scout.svg?v=2",
-      "capa": "/assets/capas/bt-scout.svg?v=2",
+      "capa": "/assets/capas/bt-scout.svg?v=29",
       "seo_title": "BT Scout: placar e scout de beach tennis",
       "seo_desc": "App de beach tennis para arena de areia: placar oficial, scout por fundamento, turma do dia, campeonatos, galeria de fotos e placar no telão. Grátis."
     },
@@ -128,7 +128,7 @@
       "group": "esporte",
       "gratis": true,
       "icon": "/assets/icons/basket3.png",
-      "capa": "/assets/capas/basket3.jpg",
+      "capa": "/assets/capas/basket3.svg?v=29",
       "seo_title": "Basket3: racha de basquete 3x3 e 5x5",
       "seo_desc": "App de racha de basquete 3x3 e 5x5: lista de presença, sorteio de times equilibrados, placar ao vivo, ranking e rateio da quadra com Pix. Grátis na Google Play."
     },
@@ -168,7 +168,7 @@
       "group": "condominio",
       "gratis": true,
       "icon": "/assets/icons/achados-de-condominios.png",
-      "capa": "/assets/capas/achados-de-condominios.jpg",
+      "capa": "/assets/capas/achados-de-condominios.svg?v=29",
       "seo_title": "Achados de Condomínios: compre, venda e doe",
       "seo_desc": "Compre, venda, doe e encontre no seu condomínio e nos vizinhos: vendas, doações, vagas de garagem, serviços e muito mais. Grátis, direto no seu celular."
     },
@@ -194,7 +194,7 @@
     },
     {
       "slug": "imperio-das-maquinas",
-      "name": "Império das Máquinas",
+      "name": "Império das Máquinas Pesadas",
       "tagline": "Risco não é sorte, é gestão.",
       "description": "Pegue contratos, controle o risco e construa seu império de máquinas pesadas. Até onde você chega? Grátis.",
       "url": "https://imperiodasmaquinaspesadas.com.br",
@@ -208,7 +208,7 @@
       "group": "jogos",
       "gratis": true,
       "icon": "/assets/icons/imperio-das-maquinas.png",
-      "capa": "/assets/capas/imperio-das-maquinas.jpg",
+      "capa": "/assets/capas/imperio-das-maquinas.svg?v=29",
       "seo_title": "Império das Máquinas: simulador de máquinas pesadas",
       "seo_desc": "Simulador de gestão de máquinas pesadas: pegue contratos, controle o risco e construa seu império. Risco não é sorte, é gestão. Jogue grátis no celular."
     },
@@ -228,7 +228,7 @@
       "group": "jogos",
       "gratis": true,
       "icon": "/assets/icons/gemmo.png",
-      "capa": "/assets/capas/gemmo.jpg",
+      "capa": "/assets/capas/gemmo.svg?v=29",
       "seo_title": "Gemmo: o jogo de combinar gemas",
       "seo_desc": "Combine gemas com o Gemmo e restaure o Palácio de Cristal. Mais de 300 fases, gema listrada, bomba, gema arco-íris e presente diário. Grátis no celular."
     },
