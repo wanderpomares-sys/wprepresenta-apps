@@ -286,6 +286,27 @@
       "capa": "/assets/capas/hoopix.jpg",
       "seo_title": "Hoopix: jogo de gestão de basquete, do bairro à LMB",
       "seo_desc": "Jogo de gestão de basquete: monte seu time, treine, escale e suba da Liga de Bairro até a LMB para conquistar a Copa dos Campeões Mundiais. Você chega lá?"
+    },
+    {
+      "slug": "maisfesta",
+      "name": "MaisFesta",
+      "tagline": "Menos fila, Mais Festa.",
+      "description": "Sua bilheteria eletrônica: crédito, pedido e senha no celular para festas e eventos.",
+      "url": "https://www.maisfesta.com.br",
+      "play": "",
+      "status": "live",
+      "keywords": [
+        "bilheteria eletrônica",
+        "festa",
+        "evento",
+        "crédito na festa"
+      ],
+      "group": "eventos",
+      "gratis": false,
+      "icon": "/assets/icons/maisfesta.svg",
+      "capa": "/assets/capas/maisfesta.svg?v=34",
+      "seo_title": "MaisFesta: Menos fila, Mais Festa",
+      "seo_desc": "Sua bilheteria eletrônica: crédito, pedido e senha no celular para festas e eventos. Menos fila, Mais Festa."
     }
   ],
   "groups": [
@@ -318,6 +339,12 @@
       "name": "Condomínio",
       "intro": "Compra, venda e doação entre vizinhos.",
       "tint": "#F6EAC6"
+    },
+    {
+      "id": "eventos",
+      "name": "Eventos",
+      "intro": "Festa e evento vendendo sem fila de fichinha.",
+      "tint": "#F3E3C8"
     }
   ],
   "home_order": [
