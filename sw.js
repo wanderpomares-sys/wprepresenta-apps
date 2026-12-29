@@ -1,5 +1,5 @@
 // Service worker simples: sempre busca a versão nova; sem internet, usa a última cópia salva.
-const CACHE = 'wpa-v12-capas-29-12';
+const CACHE = 'wpa-v13-baba-certa-29-12';
 self.addEventListener('install', (e) => self.skipWaiting());
 self.addEventListener('activate', (e) => e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', (e) => {
