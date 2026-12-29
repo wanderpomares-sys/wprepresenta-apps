@@ -96,8 +96,8 @@
       "name": "BT Scout",
       "tagline": "Placar, scout e turma do dia na arena de areia.",
       "description": "Beach tennis na arena: placar oficial, scout por fundamento, turma, campeonatos, galeria e telão. Organize a galera e veja seu jogo. Grátis.",
-      "url": "https://wanderpomares-sys.github.io/BTScout-/",
-      "play": "",
+      "url": "https://www.btscout.com.br",
+      "play": "https://play.google.com/store/apps/details?id=br.com.btscout.twa",
       "status": "live",
       "keywords": [
         "beach tennis",
@@ -107,8 +107,8 @@
       ],
       "group": "esporte",
       "gratis": true,
-      "icon": "/assets/icons/bt-scout.svg",
-      "capa": "/assets/capas/bt-scout.svg",
+      "icon": "/assets/icons/bt-scout.svg?v=2",
+      "capa": "/assets/capas/bt-scout.svg?v=2",
       "seo_title": "BT Scout: placar e scout de beach tennis",
       "seo_desc": "App de beach tennis para arena de areia: placar oficial, scout por fundamento, turma do dia, campeonatos, galeria de fotos e placar no telão. Grátis."
     },
