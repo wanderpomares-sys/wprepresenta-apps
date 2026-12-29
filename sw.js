@@ -1,5 +1,5 @@
 // Service worker simples: sempre busca a versão nova; sem internet, usa a última cópia salva.
-const CACHE = 'wpa-v32-achados-previa-certa';
+const CACHE = 'wpa-v33-quadrafc-previa';
 self.addEventListener('install', (e) => self.skipWaiting());
 self.addEventListener('activate', (e) => e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', (e) => {
