@@ -13,7 +13,7 @@ HOJE = date.today().isoformat()
 POR_SLUG = {a["slug"]: a for a in A}
 VERSAO = HOJE.replace("-", "")
 
-SHARE_DESC = "Apps e jogos para o celular: fut de quadra, society, basquete, vôlei de areia e de quadra, pets, finanças da família, condomínio e jogos. Baixe na Google Play ou use no navegador."
+SHARE_DESC = "Apps e jogos para o celular: fut de quadra, society, basquete, vôlei de areia e de quadra, beach tennis, gestão de arena, festas e eventos, pets, finanças da família, condomínio e jogos. Baixe na Google Play ou use no navegador."
 
 
 def ld(obj):

@@ -26,7 +26,7 @@
       "group": "pets",
       "gratis": false,
       "icon": "/assets/icons/baba-do-pet.png",
-      "capa": "/assets/capas/baba-do-pet.svg?v=29",
+      "capa": "/assets/capas/baba-do-pet.svg?v=31",
       "seo_title": "Babá do Pet: vacinas, ração, peso e gastos do pet",
       "seo_desc": "Vacinas, ração, peso, banho, remédio, passeio, consulta e gastos do seu pet num só lugar. Quanto você gasta com o seu pet? Abra o Babá do Pet e descubra."
     },
@@ -47,7 +47,7 @@
       "group": "esporte",
       "gratis": true,
       "icon": "/assets/icons/quadrafc.png",
-      "capa": "/assets/capas/quadrafc.svg?v=29",
+      "capa": "/assets/capas/quadrafc.svg?v=33",
       "seo_title": "QuadraFC: seu fut de quadra e society no telão",
       "seo_desc": "App de fut de quadra e society: sorteio de times, placar ao vivo na TV, quem ganha fica, rateio da quadra e do churrasco, campeonatos e TV do bar. Grátis."
     },
@@ -113,6 +113,27 @@
       "seo_desc": "App de beach tennis para arena de areia: placar oficial, scout por fundamento, turma do dia, campeonatos, galeria de fotos e placar no telão. Grátis."
     },
     {
+      "slug": "arena-total",
+      "name": "Arena Total",
+      "tagline": "A gestão da sua arena esportiva, no celular e no computador.",
+      "description": "Reservas de quadra, aulas, mensalidades, caixa, bar com comanda e aluguel de espaços para arenas de beach tennis, futebol society e vôlei de areia.",
+      "url": "https://wanderpomares-sys.github.io/ArenaTotal/",
+      "play": "",
+      "status": "live",
+      "keywords": [
+        "gestão de arena esportiva",
+        "reserva de quadra",
+        "app para arena de beach tennis",
+        "gestão de quadras"
+      ],
+      "group": "esporte",
+      "gratis": false,
+      "icon": "/assets/icons/arena-total.png",
+      "capa": "/assets/capas/arena-total.jpg",
+      "seo_title": "Arena Total: gestão de arena esportiva e reserva de quadra",
+      "seo_desc": "Gestão de arena de beach tennis, futebol society e vôlei de areia: reservas de quadra, aulas, mensalidades, caixa, bar com comanda, cozinha e aluguel de espaços."
+    },
+    {
       "slug": "basket3",
       "name": "Basket3",
       "tagline": "O racha de basquete organizado, do 3x3 ao 5x5.",
@@ -138,7 +159,7 @@
       "tagline": "Scout 5x5 do técnico, lance a lance.",
       "description": "Jogo ao vivo com mapa de arremessos, faltas, substituições, boxscore e placar grande na TV. Veja o jogo pelos números. Grátis.",
       "url": "https://wanderpomares-sys.github.io/Basket5/",
-      "play": "",
+      "play": "https://play.google.com/store/apps/details?id=br.com.basket5.twa",
       "status": "live",
       "keywords": [
         "scout basquete 5x5",
@@ -150,7 +171,7 @@
       "icon": "/assets/icons/basket5.svg",
       "capa": "/assets/capas/basket5.svg",
       "seo_title": "Basket5: scout de basquete 5x5 do técnico",
-      "seo_desc": "Scout de basquete 5x5: jogo ao vivo, mapa de arremessos, faltas, substituições, boxscore, temporada e placar na TV. Grátis no navegador."
+      "seo_desc": "Scout de basquete 5x5: jogo ao vivo, mapa de arremessos, faltas, substituições, boxscore, temporada e placar na TV. Grátis na Google Play e no navegador."
     },
     {
       "slug": "achados-de-condominios",
@@ -168,7 +189,7 @@
       "group": "condominio",
       "gratis": true,
       "icon": "/assets/icons/achados-de-condominios.png",
-      "capa": "/assets/capas/achados-de-condominios.svg?v=29",
+      "capa": "/assets/capas/achados-de-condominios.svg?v=32",
       "seo_title": "Achados de Condomínios: compre, venda e doe",
       "seo_desc": "Compre, venda, doe e encontre no seu condomínio e nos vizinhos: vendas, doações, vagas de garagem, serviços e muito mais. Grátis, direto no seu celular."
     },
@@ -188,7 +209,7 @@
       "group": "financas",
       "gratis": true,
       "icon": "/assets/icons/smart-finance-family.png",
-      "capa": "/assets/capas/smart-finance-family.jpg",
+      "capa": "/assets/capas/smart-finance-family.svg?v=30",
       "seo_title": "Smart Finance Family: finanças da família",
       "seo_desc": "Gestão financeira familiar: importe extratos e veja para onde o dinheiro vai, com análise inteligente e backup criptografado. Grátis, direto no celular."
     },
@@ -273,7 +294,7 @@
       "tagline": "Do bairro à LMB.",
       "description": "Comece na Liga de Bairro: treine, escale, cuide do cansaço e dos egos do elenco. Só o campeão sobe. Você chega à Copa dos Campeões Mundiais?",
       "url": "https://hoopix.com.br",
-      "play": "",
+      "play": "https://play.google.com/store/apps/details?id=br.com.hoopix.twa",
       "status": "live",
       "keywords": [
         "jogo de basquete",
@@ -283,7 +304,7 @@
       "group": "jogos",
       "gratis": false,
       "icon": "/assets/icons/hoopix.png",
-      "capa": "/assets/capas/hoopix.jpg",
+      "capa": "/assets/capas/hoopix.svg?v=30",
       "seo_title": "Hoopix: jogo de gestão de basquete, do bairro à LMB",
       "seo_desc": "Jogo de gestão de basquete: monte seu time, treine, escale e suba da Liga de Bairro até a LMB para conquistar a Copa dos Campeões Mundiais. Você chega lá?"
     },
@@ -313,7 +334,7 @@
     {
       "id": "esporte",
       "name": "Esporte",
-      "intro": "Fut de quadra, society, basquete, vôlei de areia, vôlei de quadra e beach tennis, com placar e estatística.",
+      "intro": "Fut de quadra, society, basquete, vôlei de areia, vôlei de quadra e beach tennis, com placar, estatística e gestão de arena.",
       "tint": "#DCE7FA"
     },
     {
@@ -353,14 +374,16 @@
     "quadrafc",
     "basket3",
     "basket5",
+    "hoopix",
     "areia-scout",
     "volei-6",
     "bt-scout",
+    "arena-total",
+    "achados-de-condominios",
     "imperio-das-maquinas",
     "telegame-77",
-    "hoopix",
     "smart-finance-family",
-    "achados-de-condominios",
+    "maisfesta",
     "rio-em-chamas-3d"
   ]
 }
